@@ -5,7 +5,7 @@ Welcome to the darktable wiki! It's currently in construction.
 For now, see : https://redmine.darktable.org/projects/darktable/wiki/Building_darktable_22
 (to be migrated here and updated).
 
-Before testing the developpement version, remember to keep frequent backups of the following files in your `~./config/dartable` directory:
+Before testing the developpement version, remember to keep frequent backups of the following files in your `~./config/darktable` directory:
 
 * daktablerc
 * data.db
@@ -22,7 +22,7 @@ When you report a bug, please remember developpers are not magicians and are not
 3. the hardware used: GPU, CPU, RAM
 4. does your issue arise with or without OpenCL enabled, or both ?
 5. what were you doing when the issue arised ?
-6. if you backup and delete the `~./config/dartable` directory (meaning you reset it to default post-install state), does the issue reproduce ?
+6. if you backup and delete the `~./config/darktable` directory (meaning you reset it to default post-install state), does the issue reproduce ?
 
 ## Contributing
 
