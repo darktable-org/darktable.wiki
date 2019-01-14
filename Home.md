@@ -41,3 +41,13 @@ There is duplicated code in the software that could be factorized and put into l
 ### New
 
 See the developper's guide to begin hacking in darktable.
+
+## Proposing features
+
+While proposing new features, keep in mind that darktable:
+
+* tries to stay compatible with its earlier versions, 
+* does not have a full-time team of software engineers, 
+* tries to stay fairly usable on limited hardware.
+
+Consequently, new features that require the latest GPU monster to give usable performance are not likely to make it inside the core. That applies to most ground-breaking machine-learning features.
