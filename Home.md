@@ -1,0 +1,41 @@
+Welcome to the darktable wiki! It's currently in construction.
+
+## Building darktable
+
+For now, see : https://redmine.darktable.org/projects/darktable/wiki/Building_darktable_22
+(to be migrated here and updated).
+
+Before testing the developpement version, remember to keep frequent backups of the following files in your `~./config/dartable` directory:
+
+* daktablerc
+* data.db
+* library.db
+
+## Reporting bugs
+
+When you report a bug, please remember developpers are not magicians and are not in front of your desktop. The same error can have multiple causes, and dropping backtraces is usually not enough. To help us understand your problem remotely, please provide as many details as possible, like:
+
+1. the backtrace generated, if possible,
+2. the OS used, its version, the non-standard tweaks you might have done,
+3. the hardware used: GPU, CPU, RAM
+4. does your issue arise with or without OpenCL enabled, or both ?
+5. what were you doing when the issue arised ?
+6. if you backup and delete the `~./config/dartable` directory (meaning you reset it to default post-install state), does the issue reproduce ?
+
+## Contributing
+
+### Easy
+
+Try building pull requests (in sandboxes, or backup your config files first — see above), and give feedback on them or report bugs. Build the master and report bugs or performance dropdowns.
+
+### Medium
+
+There are lots of rough corners in darktable regarding UI glitches (GTK, Cairo) and many bugs affect them. Also, usability and ergonomics could be improved. The darktable project can count on several scientists for the image processing parts, but lacks graphists and UI designers to help building clear interfaces.
+
+### Hard
+
+There is duplicated code in the software that could be factorized and put into libraries. Also, bugs are piling up faster than we can fix them, so any help is always welcome.
+
+### New
+
+See the developper's guide to begin hacking in darktable.
