@@ -1,3 +1,11 @@
+## Understanding color and color management
+
+Some useful ressources to jump into digital color management, editing pipeline, calibrations, view transform, etc. :
+
+* https://www.visualeffectssociety.com/sites/default/files/files/cinematic_color_ves.pdf
+* https://acescentral.com/
+* http://last.hit.bme.hu/download/firtha/video/Colorimetry/Fairchild_M._Color_appearance_models__2005.pdf
+
 ## Views
 
 ## Preferences
