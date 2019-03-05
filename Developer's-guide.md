@@ -6,6 +6,14 @@ Some useful ressources to jump into digital color management, editing pipeline, 
 * https://acescentral.com/
 * http://last.hit.bme.hu/download/firtha/video/Colorimetry/Fairchild_M._Color_appearance_models__2005.pdf
 
+## Writing efficient code
+
+Pixels are essentially 4D RGBA vectors. Since 2004, processors have got special abilities to process vectors and apply Single Instructions on Multiple Data (SIMD). This allows to speed-up the computations by processing 1 pixel (SSE2) to 4 pixels (AVX-512) at the same time, saving a lot of CPU cycles.
+
+darktable has 3 version of its IOPs : pure C (scalar), SSE2 (vectorized for 4 floats) and OpenCL (vectorized on GPU). That triggers some redundancy in the code. However, modern compilers and the OpenMP library have auto-vectorization options that could optimize pure C, provided the code is written in a vectorizable way and uses some pragmas to give hints to the compiler.
+
+Write vectorizable code : https://info.ornl.gov/sites/publications/files/Pub69214.pdf
+
 ## Views
 
 ## Preferences
