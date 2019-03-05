@@ -23,7 +23,8 @@ Best practices for auto-vectorization:
 * align arrays on 64 bytes and pixels on 16 bytes blocks so the memory is contiguous and the CPU can load full cache lines (and avoid segfaults),
 * write small functions and optimize locally (one loop/function), using OpenMP and/or compiler pragmas,
 * keep your code stupid simple, systematic and avoid smart-ass pointer arithmetic because it will only lead the compiler to detect variable dependencies and pointer aliasing where there are none,
-* avoid casts 
+* avoid types casts,
+* declare inpus/output pointers as `*const` and variables as `const` to avoid false-sharing in parallel loops (using  `shared(variable)` OpenMP pragma),
 * look at Rawtherapee source code because these guys got is right.
 
 ## Views
