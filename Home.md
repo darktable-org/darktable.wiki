@@ -40,7 +40,7 @@ There is duplicated code in the software that could be factorized and put into l
 
 ### New
 
-See the developper's guide to begin hacking in darktable.
+See the [developper's guide](https://github.com/darktable-org/darktable/wiki/Developer's-guide) to begin hacking in darktable.
 
 ## Proposing features
 
