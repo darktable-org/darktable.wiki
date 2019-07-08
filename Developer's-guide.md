@@ -20,22 +20,23 @@ Best practices for auto-vectorization:
 * pixels should only be referenced from the base pointer of their array and the indices of the loops, not from implicit pointer increments, for example:
 ```lang-C
 float *image = in; 
-for(size_t i= 0; i < width; ++i)
+for(size_t i= 0; i < height; ++i)
 {
-  float *pixel = image + i * width;
-  for(size_t j = 0; j < height; ++j)
+  float *pixel = (float *)image + i * width;
+  for(size_t j = 0; j < width; ++j)
   {
     *pixel = whatever;
     pixel++;
   }
+
 }
 ```
 should be written :
 ```lang-C
 float *image = in; 
-for(size_t i= 0; i < width; ++i)
+for(size_t i= 0; i < height; ++i)
 {
-  for(size_t j = 0; j < height; ++j)
+  for(size_t j = 0; j < width; ++j)
   {
     image[i * width + j] = whatever;
   }
