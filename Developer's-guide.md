@@ -17,7 +17,31 @@ Write vectorizable code : https://info.ornl.gov/sites/publications/files/Pub6921
 Best practices for auto-vectorization:
 
 * avoid branches in loops that change the control flow. Use inline statements like `absolute = (x > 0) ? x : -x;` so they can be converted to bytes masks in SIMD,
-* try to reference pixels from the base pointer of their array instead of declaring intermediate pointers that could look like aliasing to the compiler,
+* pixels should only be referenced from the base pointer of their array and the indices of the loops, not from implicit pointer increments, for example:
+```lang-C
+float *image = in; 
+for(size_t i= 0; i < width; ++i)
+{
+  float *pixel = image + i * width;
+  for(size_t j = 0; j < height; ++j)
+  {
+    *pixel = whatever;
+    pixel++;
+  }
+}
+```
+should be written :
+```lang-C
+float *image = in; 
+for(size_t i= 0; i < width; ++i)
+{
+  for(size_t j = 0; j < height; ++j)
+  {
+    image[i * width + j] = whatever;
+  }
+}
+```
+
 * if you use nested loops (e.g. loop on the width and height of the array), declare the pixel pointers in the innermost loop and use `collapse(2)` in the OpenMP pragma so the compiler will be able to optimize the cache/memory use and split the loop more evenly between the different threads,
 * use flat indexing of arrays whenever possible (`for(size_t k = 0 ; k < ch * width * height ; k += ch)`) instead of nested width/height/channels loops,
 * use the `restrict` keyword on image/pixels pointers to avoid aliasing and avoid inplace operations on pixels (`*out` must always be different from `*in`) so you don't trigger variable dependencies between threads
