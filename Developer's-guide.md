@@ -6,6 +6,16 @@ Some useful ressources to jump into digital color management, editing pipeline, 
 * https://acescentral.com/
 * http://last.hit.bme.hu/download/firtha/video/Colorimetry/Fairchild_M._Color_appearance_models__2005.pdf
 
+## Designing vs. hacking
+
+Too many programmers jump on their IDE before being sure they actually understand the problem they are trying to solve. darktable is full of saturday-afternoon projects that lack polish, disregard ergonomics and got their inner colour science wrong. Yet, they sort of help and allow to get some work done, but running the extra mile could have made them more (or simply) efficient.
+
+Design is a process by which we match the needs of a category of users with a technical solution by building a tool. For the tool to be adapted to users needs, one has to know first what kind of users is targeted, what their real need is (and not what they think their need is), then sketch several possible solutions, before finally bending some code to do it.
+
+While designing a tool, draw, sketch, write, research what the academia has to say about your problem and the state of the art, then **finally** prototype something. Don't open your IDE until you got everything figured out on paper first.
+
+Hacking is nice and all, but often ends up with half-baked code that produces toys, not tools.
+
 ## Writing efficient code
 
 Pixels are essentially 4D RGBA vectors. Since 2004, processors have got special abilities to process vectors and apply Single Instructions on Multiple Data (SIMD). This allows to speed-up the computations by processing 1 pixel (SSE2) to 4 pixels (AVX-512) at the same time, saving a lot of CPU cycles.
@@ -41,8 +51,8 @@ for(size_t i = 0; i < height; ++i)
   }
 }
 ```
-In the former, the address pointed by `pixel` depends on the previous loop iteration, which prevents parallelization and vectorization, and also makes the code more difficult to read. The latter uses an indexing that only depends on `i` and `j` loop increments, avoids false aliasing, and is easier to read (we immediately spots the array indexing).
-* avoid carrying `struct` arguments in functions called in loops, and unpack the `struct` members before the loop. Vectorization can't be performed on structures, but only on `float` and `int` scalars and arrays. Fore example:
+In the former, the address pointed by `pixel` depends on the previous loop iteration, which prevents parallelization and vectorization, and also makes the code more difficult to read. The latter uses an indexing that only depends on `i` and `j` loop increments, avoids false aliasing, and is easier to read (we immediately spot the array indexing).
+* avoid carrying `struct` arguments in functions called in loops, and unpack the `struct` members before the loop. Vectorization can't be performed on structures, but only on `float` and `int` scalars and arrays. For example:
 ```lang-C
 typedef struct iop_data_t
 {
