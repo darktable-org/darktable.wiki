@@ -19,7 +19,7 @@ Best practices for auto-vectorization:
 * avoid branches in loops that change the control flow. Use inline statements like `absolute = (x > 0) ? x : -x;` so they can be converted to bytes masks in SIMD,
 * pixels should only be referenced from the base pointer of their array and the indices of the loops, not from implicit pointer increments, for example:
 ```lang-C
-float *image = in; 
+float *image = (float *)in; 
 for(size_t i= 0; i < height; ++i)
 {
   float *pixel = (float *)image + i * width;
@@ -28,13 +28,12 @@ for(size_t i= 0; i < height; ++i)
     *pixel = whatever;
     pixel++;
   }
-
 }
 ```
 should be written :
 ```lang-C
-float *image = in; 
-for(size_t i= 0; i < height; ++i)
+float *const restrict image = (float *)in; 
+for(size_t i = 0; i < height; ++i)
 {
   for(size_t j = 0; j < width; ++j)
   {
@@ -42,7 +41,80 @@ for(size_t i= 0; i < height; ++i)
   }
 }
 ```
+In the former, the address pointed by `pixel` depends on the previous loop iteration, which prevents parallelization and vectorization, and also makes the code more difficult to read. The latter uses an indexing that only depends on `i` and `j` loop increments, avoids false aliasing, and is easier to read (we immediately spots the array indexing).
+* avoid carrying `struct` arguments in functions called in loops, and unpack the `struct` members before the loop. Vectorization can't be performed on structures, but only on `float` and `int` scalars and arrays. Fore example:
+```lang-C
+typedef struct iop_data_t
+{
+  float[4] pixel;
+  float factor;
+} iop_data_t;
 
+float foo(float x, struct iop_data_t *bar)
+{
+  return bar->factor * (x + bar->pixel[0] + bar->pixel[1] + bar->pixel[2] + bar->pixel[3]);
+}
+
+void loop(const float *in, float *out, const size_t width, const size_t height, const struct iop_data_t bar)
+{
+  for(size_t k = 0; k < height * width; ++k)
+  {
+    out[k] = foo(in[k], bar); // the non-vectorized function will be called at each iteration (expensive)
+  }
+} 
+```
+should be written:
+```lang-C
+typedef struct iop_data_t
+{
+  float[4] pixel;
+  float factor;
+} iop_data_t;
+
+#ifdef _OPENMP
+#pragma declare simd
+#endif
+/* declare the function vectorizable and inline it to avoid calls from within the loop */
+inline float foo(const float x, const float pixel[4], const float factor)
+{
+  float sum = x;
+
+  /* use a SIMD reduction to vectorize the sum */
+  #ifdef _OPENMP
+  #pragma omp simd aligned(pixel:16) reduction(+:sum)
+  #endif
+  for(size_t k = 0; k < 4; ++k)
+    sum += pixel[k];
+
+  return factor * sum;
+}
+
+void loop(const float *const restrict in, // use constant pointers and restrict keyword to avoid false-aliasing
+          float *const restrict out, 
+          const size_t width, const size_t height, const struct iop_data_t bar)
+{
+  /* unpack the struct members */
+  const float *const restrict pixel = bar->pixel;
+  const float factor = bar-> factor;
+
+  #ifdef _OPENMP
+  #pragma omp parallel for simd default(none) \
+  dt_omp_firstprivate(in, out, pixel, factor, width, height) \
+  schedule(simd:static) aligned(in, out:64)
+  #endif
+  for(size_t k = 0; k < height * width; ++k)
+  {
+    /* 
+    * now the code of the function foo is copied inside the loop
+    * so we avoid functions calls
+    * and the compiler can vectorize the content of foo at the loop level
+    * for example, on AVX2 platforms, the compiler could optimize the function
+    * to process 16 elements of out and in at every loop step to save cycles.
+    */
+    out[k] = foo(in[k], pixel, factor);
+  }
+} 
+```
 * if you use nested loops (e.g. loop on the width and height of the array), declare the pixel pointers in the innermost loop and use `collapse(2)` in the OpenMP pragma so the compiler will be able to optimize the cache/memory use and split the loop more evenly between the different threads,
 * use flat indexing of arrays whenever possible (`for(size_t k = 0 ; k < ch * width * height ; k += ch)`) instead of nested width/height/channels loops,
 * use the `restrict` keyword on image/pixels pointers to avoid aliasing and avoid inplace operations on pixels (`*out` must always be different from `*in`) so you don't trigger variable dependencies between threads
