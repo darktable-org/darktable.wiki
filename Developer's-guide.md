@@ -67,7 +67,7 @@ should be written:
 ```lang-C
 typedef struct iop_data_t
 {
-  float[4] pixel;
+  float[4] pixel DT_ALIGNED_PIXEL; // align on 16-bits addresses
   float factor;
 } iop_data_t;
 
