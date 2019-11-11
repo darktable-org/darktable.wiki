@@ -24,6 +24,8 @@ When you report a bug, please remember developpers are not magicians and are not
 5. what were you doing when the issue arised ?
 6. if you backup and delete the `~./config/darktable` directory (meaning you reset it to default post-install state), does the issue reproduce ?
 
+If you compile darktable from the git sources, ensure you recursively removed all the `build` local directory and the `/opt/darktable` install directory before building, because many bugs can come from merging or leftovers issues.
+
 ## Contributing
 
 ### Easy
