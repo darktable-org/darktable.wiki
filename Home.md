@@ -5,9 +5,9 @@ Welcome to the darktable wiki! It's currently in construction.
 For now, see : https://redmine.darktable.org/projects/darktable/wiki/Building_darktable_22
 (to be migrated here and updated).
 
-Before testing the developpement version, remember to keep frequent backups of the following files in your `~./config/darktable` directory:
+Before testing the development version, remember to keep frequent backups of the following files in your `~./config/darktable` directory:
 
-* daktablerc
+* darktablerc
 * data.db
 * library.db
 
@@ -15,7 +15,7 @@ Errors during building are usually related to missing dependencies. If the compi
 
 ## Reporting bugs
 
-When you report a bug, please remember developpers are not magicians and are not in front of your desktop. The same error can have multiple causes, and dropping backtraces is usually not enough. To help us understand your problem remotely, please provide as many details as possible, like:
+When you report a bug, please remember developers are not magicians and are not in front of your desktop. The same error can have multiple causes, and dropping backtraces is usually not enough. To help us understand your problem remotely, please provide as many details as possible, like:
 
 1. the backtrace generated, if possible,
 2. the OS used, its version, the non-standard tweaks you might have done,
@@ -42,7 +42,7 @@ There is duplicated code in the software that could be factorized and put into l
 
 ### New
 
-See the [developper's guide](https://github.com/darktable-org/darktable/wiki/Developer's-guide) to begin hacking in darktable.
+See the [developer's guide](https://github.com/darktable-org/darktable/wiki/Developer's-guide) to begin hacking in darktable.
 
 ## Proposing features
 
