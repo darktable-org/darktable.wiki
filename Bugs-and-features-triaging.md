@@ -15,7 +15,7 @@ This is a proposal of labels for triaging issues (bugs and feature requests) in 
   * code base: _meaking darktable source code easier to manage_ 
   * translation: _make darktable international_
 * **Difficulty**: _how hard will be the change ?_
-  * difficult: _big changes across different parts of the code base_
+  * hard: _big changes across different parts of the code base_
   * average: _some changes across different parts of the code base_
   * trivial: _some changes in a couple of functions_
 * **Priority**: _how urgent is this ?_
