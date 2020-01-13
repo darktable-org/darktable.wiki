@@ -1,7 +1,5 @@
 To understand what it is to remotely hunt bugs without having access to your computer, please read this: https://discuss.pixls.us/t/dont-report-bugs-contribute-to-bugs-hunting/14911
 
-## Summary
-
 There are more than 300.000 lines of code inside darktable, that makes more than 300.000 lines possible causes for each bug. Whenever you report a bug, you need to be accurate, specific and give as many details as you can so we can narrow down the causes.
 
 "Details mean":
