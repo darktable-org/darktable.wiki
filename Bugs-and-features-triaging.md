@@ -21,7 +21,7 @@ This is a proposal of labels for triaging issues (bugs and feature requests) in 
   * medium: _core features are degraded in a way that is still mostly usable, software stutters…_
   * low: _core features work as expected, only secondary/optional features don't_
 
-## Bugs
+## Bugs only
 
 * **Reproducibility**: _how consistent is the bug ?_
   * confirmed: _a way to make the bug re-appear 99% of times has been found_
@@ -37,7 +37,7 @@ This is a proposal of labels for triaging issues (bugs and feature requests) in 
   * upstream: _the bug needs a fix outside of the scope of darktable, in an external lib or in a driver_
   * invalid: _the bug is not a bug, but a feature. Such bugs are usually a hint that the user manual should be improved (or read)_
 
-## Features requests
+## Features requests only
 
 * **Status**:
   * new: _new features to add_
