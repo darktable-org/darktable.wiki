@@ -2,7 +2,7 @@ To understand what it is to remotely hunt bugs without having access to your com
 
 There are more than 300.000 lines of code inside darktable, that makes more than 300.000 possible causes for each bug. Whenever you report a bug, you need to be accurate, specific and give as many details as you can so we can narrow down the causes.
 
-"Details mean":
+"**Details**" mean:
 
 1. what exactly did you expect ?
 2. what exactly did happen ?
