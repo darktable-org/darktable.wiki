@@ -41,7 +41,7 @@ This is a proposal of labels for triaging issues (bugs and feature requests) in 
 
 ## Features requests only
 
-* **Status**:
+* **Feature kind**:
   * new: _new features to add_
   * enhancement: _current features to improve_
   * redesign: _current features to rewrite_
