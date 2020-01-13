@@ -7,13 +7,15 @@ This is a proposal of labels for triaging issues (bugs and feature requests) in 
   * CLI: _running darktable in command-line_
   * image processing: _correcting pixels_
   * digital assets management: _files, collections, archiving, tags, etc._
-  * hardware support: _dealing with drivers and external devices: GPU, cameras, printers_
+  * hardware support: _dealing with drivers and external devices: GPU, printers_
   * software support: _wiring external libs and software: LittleCMS, colord, G'MIC, enfuse/enblend, etc._
   * performance: _doing everything the same but faster_
   * color management: _ensuring consistency of colour adaptation through display/output profiles_
   * OS support: _making darktable work on particular operating systems_
   * code base: _meaking darktable source code easier to manage_ 
   * translation: _make darktable international_
+  * camera support: _adding WB support for new cameras_
+  * noise profiles: _adding noise profiles for new cameras_
 * **Difficulty**: _how hard will be the change ?_
   * hard: _big changes across different parts of the code base_
   * average: _some changes across different parts of the code base_
