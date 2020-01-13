@@ -27,7 +27,7 @@ This is a proposal of labels for triaging issues (bugs and feature requests) in 
 
 * **Reproducibility**: _how consistent is the bug ?_
   * confirmed: _a way to make the bug re-appear 99% of times has been found_
-  * random: _the bug appears more than 60% of times but the causes are still unclear_
+  * random: _the bug appears more than 30% of times but the causes are still unclear_
   * peculiar: _the bug seems to affect only a specific target and cannot be reproduced elsewhere_
 * **Understandability**: _do the developers have enough info to start working ?_
   * clear: _devs have a complete bug report with all the relevant info to start fixing_
