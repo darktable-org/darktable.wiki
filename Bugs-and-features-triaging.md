@@ -12,10 +12,11 @@ This is a proposal of labels for triaging issues (bugs and feature requests) in 
   * performance: _doing everything the same but faster_
   * color management: _ensuring consistency of colour adaptation through display/output profiles_
   * OS support: _making darktable work on particular operating systems_
-  * code base: _meaking darktable source code easier to manage_ 
+  * code base: _making darktable source code easier to manage_ 
   * translation: _make darktable international_
-  * camera support: _adding WB support for new cameras_
+  * camera support: _adding WB and raw support for new cameras_
   * noise profiles: _adding noise profiles for new cameras_
+  * user manual: _improving the documentation_
 * **Difficulty**: _how hard will be the change ?_
   * hard: _big changes across different parts of the code base_
   * average: _some changes across different parts of the code base_
