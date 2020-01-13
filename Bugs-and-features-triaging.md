@@ -34,6 +34,7 @@ This is a proposal of labels for triaging issues (bugs and feature requests) in 
   * incomplete: _devs lack some important info to start fixing_
   * unclear: _devs lack most or all important info and can do nothing, the report will be closed after 2 weeks if not improved_
 * **Follow-up**: _how advanced is the fix ?_
+  * pending: _someone needs to start working on that_
   * work in progress: _someone is currently working on that, check with them before taking over_
   * won't fix: _the bug needs a fix outside of the scope of darktable, at a theoretical level (maths/physics), or needs a complete rewrite of the application_
   * upstream: _the bug needs a fix outside of the scope of darktable, in an external lib or in a driver_
