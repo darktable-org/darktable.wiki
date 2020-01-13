@@ -13,6 +13,10 @@ Before testing the development version, remember to keep frequent backups of the
 
 Errors during building are usually related to missing dependencies. If the compilation fails, take a look at the error message, and if it reports a missing dependency, search which package provides it in your distribution and install it. Then, build again and repeat until you have all your dependencies installed.
 
+## Distribution-specific build instructions
+
+* [[Ubuntu 18.04|Build instructions for Ubuntu 18.04]]
+
 ## Reporting bugs
 
 When you report a bug, please remember developers are not magicians and are not in front of your desktop. The same error can have multiple causes, and dropping backtraces is usually not enough. To help us understand your problem remotely, please provide as many details as possible, like:
