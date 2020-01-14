@@ -1,3 +1,5 @@
+See also the old version: https://redmine.darktable.org/projects/darktable/wiki/Building_darktable_22#Ubuntu-1704-and-1710
+
 ### Install prerequisites
 
 The following code snippet is essentially equivalent to opening the "Software & Updates" program, selecting the "Source code" checkbox, hitting the "Update" button, running `sudo apt-get build-dep darktable`, and finally deselecting the "Source code" checkbox.  All lines must be pasted at once into a terminal.
