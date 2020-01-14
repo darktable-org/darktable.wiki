@@ -1,4 +1,4 @@
-See also the old version: https://redmine.darktable.org/projects/darktable/wiki/Building_darktable_22#Ubuntu-1704-and-1710
+See also the old version: https://redmine.darktable.org/projects/darktable/wiki/Building_darktable_22
 
 ### Install prerequisites
 
