@@ -1,1 +1,1 @@
-darktable wiki is licensed under the [Creative Commons BY-SA](https://creativecommons.org/licenses/by-sa/4.0/) terms.
+darktable wiki is licensed under the [Creative Commons BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) terms.
