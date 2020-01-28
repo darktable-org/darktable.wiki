@@ -26,8 +26,9 @@ When done compiling, you will get a note about the install command. Example:
 sudo cmake --build "/home/jdoe/Code/darktable/build" --target install -- -j16
 ~~~~
 
-# Create Symbolic Links for Desktop integration
+# Desktop integration
 
+For desktop integration with Gnome, simple create two symbolic links.
 ~~~~
 sudo ln -s /opt/darktable/share/applications/darktable.desktop /usr/share/applications/darktable.desktop
 sudo ln -s /opt/darktable/share/icons/hicolor/scalable/apps/darktable.svg /usr/share/pixmaps/darktable.svg
