@@ -15,7 +15,7 @@ sudo dnf install libgphoto2-devel OpenEXR-devel libwebp-devel flickcurl-devel op
 # Build Command
 
 ~~~~
-./build.sh --prefix /usr/local --build-type Release
+./build.sh --prefix /opt/darktable --build-type Release
 ~~~~
 
 # Install
