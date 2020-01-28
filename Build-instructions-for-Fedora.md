@@ -28,7 +28,7 @@ sudo cmake --build "/home/jdoe/Code/darktable/build" --target install -- -j16
 
 # Desktop integration
 
-For desktop integration with Gnome, simple create two symbolic links.
+For desktop integration with Gnome, simply create two symbolic links.
 ~~~~
 sudo ln -s /opt/darktable/share/applications/darktable.desktop /usr/share/applications/darktable.desktop
 sudo ln -s /opt/darktable/share/icons/hicolor/scalable/apps/darktable.svg /usr/share/pixmaps/darktable.svg
