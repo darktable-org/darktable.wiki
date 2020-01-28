@@ -18,6 +18,7 @@ Errors during building are usually related to missing dependencies. If the compi
 See also: https://redmine.darktable.org/projects/darktable/wiki/Building_darktable_22
 
 * [[Ubuntu 18.04|Build instructions for Ubuntu 18.04]]
+* [[Fedora|Build instructions for Fedora]]
 
 ## Reporting bugs
 
