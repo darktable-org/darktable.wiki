@@ -1,5 +1,12 @@
 This is the simplest way to build and install darktable source from git master on Fedora (confirmed on 31).
 
+# Source Code
+
+~~~~
+git clone https://github.com/darktable-org/darktable.git
+cd darktable
+~~~~
+
 # Dependencies
 	
 ~~~~
