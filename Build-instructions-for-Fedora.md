@@ -1,15 +1,9 @@
 This is the simplest way to build and install darktable source from git master on Fedora (confirmed on 31).
 
-# Required Dependencies
+# Dependencies
 	
 ~~~~
-sudo dnf install cmake gcc-c++ intltool gtk3-devel libxml2-devel lensfun-devel librsvg2-devel sqlite-devel libcurl-devel libjpeg-turbo-devel libtiff-devel lcms2-devel json-glib-devel exiv2-devel pugixml-devel libxslt lua lua-libs lua-devel
-~~~~
-
-# Optional Dependencies
-	
-~~~~
-sudo dnf install libgphoto2-devel OpenEXR-devel libwebp-devel flickcurl-devel openjpeg-devel openjpeg2-devel libsecret-devel GraphicsMagick-devel osm-gps-map-devel colord-devel colord-gtk-devel cups-devel python3-jsonschema	
+sudo dnf builddep darktable
 ~~~~
 
 # Build Command
