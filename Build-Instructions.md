@@ -9,8 +9,8 @@ cd darktable
 
 # Dependencies
 
-Fedora: `sudo dnf builddep darktable`
-openSUSE: `sudo zypper si -d darktable`
+* Fedora: `sudo dnf builddep darktable`
+* openSUSE: `sudo zypper si -d darktable`
 
 # Build Command
 
