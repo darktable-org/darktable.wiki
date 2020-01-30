@@ -8,15 +8,14 @@ cd darktable
 ~~~~
 
 # Dependencies
-	
-~~~~
-sudo dnf builddep darktable
-~~~~
+
+Fedora: `sudo dnf builddep darktable`
+openSUSE: `sudo zypper si -d darktable`
 
 # Build Command
 
 ~~~~
-./build.sh --prefix /opt/darktable --build-type Release
+cmake --build obj -DCMAKE_INSTALL_PREFIX=/opt/darktable -DCMAKE_BUILD_TYPE=RelWithDebInfo ..
 ~~~~
 
 # Install
@@ -24,7 +23,7 @@ sudo dnf builddep darktable
 When done compiling, you will get a note about the install command. Example:
 
 ~~~~
-sudo cmake --build "/home/jdoe/Code/darktable/build" --target install -- -j16
+sudo cmake --build obj --target install
 ~~~~
 
 # Desktop integration
