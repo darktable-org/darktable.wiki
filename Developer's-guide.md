@@ -1,6 +1,6 @@
 ## Understanding color and color management
 
-Some useful ressources to jump into digital color management, editing pipeline, calibrations, view transform, etc. :
+Some useful resources to jump into digital color management, editing pipeline, calibrations, view transform, etc. :
 
 * https://www.visualeffectssociety.com/sites/default/files/files/cinematic_color_ves.pdf
 * https://acescentral.com/
@@ -10,7 +10,7 @@ Some useful ressources to jump into digital color management, editing pipeline, 
 
 Too many programmers jump on their IDE before being sure they actually understand the problem they are trying to solve. darktable is full of saturday-afternoon projects that lack polish, disregard ergonomics and got their inner colour science wrong. Yet, they sort of help and allow to get some work done, but running the extra mile could have made them more (or simply) efficient.
 
-Design is a process by which we match the needs of a category of users with a technical solution by building a tool. For the tool to be adapted to users needs, one has to know first what kind of users is targeted, what their real need is (and not what they think their need is), then sketch several possible solutions, before finally bending some code to do it.
+Design is a process by which we match the needs of a category of users with a technical solution by building a tool. For the tool to be adapted to user's needs, one has to know first what kind of users is targeted, what their real need is (and not what they think their need is), then sketch several possible solutions, before finally bending some code to do it.
 
 While designing a tool, draw, sketch, write, research what the academia has to say about your problem and the state of the art, then **finally** prototype something. Don't open your IDE until you got everything figured out on paper first.
 
