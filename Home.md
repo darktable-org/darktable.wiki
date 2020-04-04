@@ -60,3 +60,7 @@ While proposing new features, keep in mind that darktable:
 * tries to stay fairly usable on limited hardware.
 
 Consequently, new features that require the latest GPU monster to give usable performance are not likely to make it inside the core. That applies to most ground-breaking machine-learning features.
+
+## Camera support
+
+See [camera support guide](https://github.com/darktable-org/darktable/wiki/Camera-support)
