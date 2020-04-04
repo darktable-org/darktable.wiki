@@ -28,11 +28,7 @@ Also, check this thread periodically: https://discuss.pixls.us/t/raw-samples-wan
 
 ## White balance presets
 
-In order to get your camera's white balance presets in darktable's white balance module, please follow the steps described here:
-https://redmine.darktable.org/projects/darktable/wiki/White_balance_presets
-
-(to be replaced with proper content on github)
-
+In order to get your camera's white balance presets in darktable's white balance module, please follow the steps described in our [white balance presets wiki](https://github.com/darktable-org/darktable/wiki/White-balance-presets)
 
 ## Noise profiles
 
