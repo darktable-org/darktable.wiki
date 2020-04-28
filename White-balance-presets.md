@@ -6,17 +6,15 @@ Many cameras offer finetuning of white balance to allow you greater control of i
 
 ## Prerequisites
 
-darktable has 2 tools to extract white balance data from images: `extract_wb` script and easier `extract_wb_from_images.sh` shell script.
+darktable has 2 tools to extract white balance data from images: `extract_wb.py` script and easier `extract_wb_from_images.sh` shell script.
 
 ### common
 
 Both scripts require `exiftool` utility. 
 
-### `extract_wb` specific
+### `extract_wb.py` specific
 
-`extract_wb` is a ruby script, available only in darktable source package
-
-please install `nekogiri` gem
+`extract_wb` is a python script, available only in darktable source package
 
 ## Preparing images
 
@@ -68,11 +66,11 @@ and send us resulting package via [white balance issue](https://github.com/darkt
 
 A developer will take care of the data and create presets in darktable
 
-### developer-centric `extract_wb`
+### developer-centric `extract_wb.py`
 
 execute
 ```
-$ /usr/share/darktable/tools/extract_wb *
+$ /usr/share/darktable/tools/extract_wb.py *
 ```
 
 You can now create new [white balance issue](https://github.com/darktable-org/darktable/issues/new?assignees=&labels=&template=noise_profile.md&title=) including generated data or prefferably - clone darkrable repo, paste data in appropriate place (sorted alphabetically) in `src/external/wb_presets.c`, compile darktable using building instructions from [Developer's portal](https://github.com/darktable-org/darktable/wiki/Developer's-portal), check if presets work and then [create a PR](https://github.com/darktable-org/darktable/pulls) with your changes.
