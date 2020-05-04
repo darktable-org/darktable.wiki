@@ -19,6 +19,4 @@ And start translating. Saving will update `lang.po`.
 
 ## Having a cleaner diff:
 
-`[diff "po"]`
-
-`textconv=msgcat --no-location --no-wrap --sort-output`
+`$ git config diff.po.textconv "msgcat --no-location --no-wrap --sort-output"`
