@@ -19,4 +19,6 @@ And start translating. Saving will update `lang.po`.
 
 ## Having a cleaner diff:
 
+To avoid lot of noises when having diff from a po file one can filter out the output by using the following filter:
+
 `$ git config diff.po.textconv "msgcat --no-location --no-wrap --sort-output"`
