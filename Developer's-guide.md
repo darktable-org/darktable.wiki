@@ -2,7 +2,7 @@
 
 Some useful resources to jump into digital color management, editing pipeline, calibrations, view transform, etc. :
 
-* https://www.visualeffectssociety.com/sites/default/files/files/cinematic_color_ves.pdf
+* http://ves.devwalk.com/wp-content/uploads/2019/03/cinematiccolorveslo.pdf
 * https://acescentral.com/
 * http://last.hit.bme.hu/download/firtha/video/Colorimetry/Fairchild_M._Color_appearance_models__2005.pdf
 * https://www.handprint.com/HP/WCL/wcolor.html
