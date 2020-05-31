@@ -1,6 +1,7 @@
-Darktable includes a tool for running a set of operations repeatably from the command line. This is very useful for testing, and in master and for 3.2 onwards a set of scripts to exercise IOP modules is now available.
-
-This page provides guidance on how to run this suite and also how to use darktable-cli to help with further testing.
+This page provides guidance on how to use:
+* an integration test suite focused on regression testing for changes to IOP modules
+* how to use the tool `darktable-cli` to help with further ad-hoc testing
+* the CMocka unit testing framework
 
 # Integration tests
 
@@ -32,6 +33,7 @@ The intention is to include a test for every IOP. If you are testing changes to 
 * Issue 5203 added further explicit options to ensure test stability: memory limit, thread limit, disable LCMS2.
 
 # darktable-cli
+Darktable includes a tool for running a set of operations repeatably from the command line. 
 This is found in the bin subdirectory of the installed location. It is useful for carrying out repeatable, automated operations during testing. It is the basis for the included suite of pipeline tests discussed in the following section.
 
 Usage:
@@ -51,8 +53,11 @@ Debug options useful for testing include:
 ### Further reading
 * darktable-cli [section of the user manual](https://darktable.gitlab.io/doc/en/overview_chapter.html#darktable_cli_commandline_parameters)
 
-# Pipeline testing
+# Unit testing
 
-
+In [PR 4154](https://github.com/darktable-org/darktable/pull/4154) a framework for unit testing using the CMocka toolset was created.
+Pre-reqs:
+* darktable must be built with `-DBUILD_TESTING=On`
+* `apt install libcmocka-dev` or `pacman -S mingw-w64-x86_64-cmocka`
 
 
