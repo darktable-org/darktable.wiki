@@ -53,6 +53,8 @@ Debug options useful for testing include:
 ## Notes on performance testing
 `-d perf` provides figures for some specific parts of back-end processing within darktable only. There are multiple further stages (and caches) between this pure computation, all the way up to how the UI renders and displays the photo, so sometimes measuring front-end and back-end performance or measuring performance across different tools can give wildly varying results. For an example see issue #2724 where the original report of "sluggish" UI behaviour did not show up in the `opencl_profiling` debug figures at all, and was fixed by changing the relationship of the front-end and the back-end even though both were performing OK.
 
+The default configuration for OpenCL is set to prioritise reponsiveness, which means that it will set *priorities* for all available OpenCL devices, but these are not absolute, and may also lead to situations where a slower OpenCL GPU picks up processing that would be better forced onto a faster GPU. There are also conditions in the default config where one of the four pipelines may execute on CPU rather than stopping and waiting for an available GPU if they are busy on tasks from the other three pipelines. Consider use of the + modifier (see OpenCL section of user manual) to force operations onto particular GPUs if that is important to your testing.
+
 ### Further reading
 * darktable-cli [section of the user manual](https://darktable.gitlab.io/doc/en/overview_chapter.html#darktable_cli_commandline_parameters)
 
