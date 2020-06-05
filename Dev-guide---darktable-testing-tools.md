@@ -7,7 +7,7 @@ This page provides guidance on how to use:
 
 The base suite of integration tests can be found in src/tests/integration. There is a detailed README.txt included.
 
-The tests use an industry measure of colour distance, created by the CIE, called Delta E (dE.) The threshold in use by Darktable developers is currently dE < 2. A limit of zero is not practical as the complex colour space computations used by darktable WILL vary slightly depending on libraries, versions, and underlying platform and OS. 
+The tests use an industry measure of colour distance, created by the CIE, called Delta E (dE.) The threshold in use by Darktable developers is currently dE < 2. A limit of zero is not practical as the complex colour space computations used by darktable WILL vary slightly depending on libraries, versions, floating point rounding differences, factoring across multiple threads, and underlying platform and OS. 
 
 The integration test scripts require some additional tools in order to be able to carry out this measurement. See below for a list of these pre-requisites; once they are installed you simply change to your src/tests/integration directory and run (for example)
 
@@ -49,6 +49,9 @@ The `--core` flag will pass the remainder of the command line through to darktab
 Debug options useful for testing include:
 * `-d perf` - adds profiling (timing) output to the console as darktable runs through the steps in a pipeline.
 * `-t <threads>` sets the maximum number of threads used by OpenMP. This is useful for reducing to single-threaded if you suspect multithreading is causing problems, and also useful for determining whether more threads is actually helping with performance.
+
+## Notes on performance testing
+`-d perf` provides figures for some specific parts of back-end processing within darktable only. There are multiple further stages (and caches) between this pure computation, all the way up to how the UI renders and displays the photo, so sometimes measuring front-end and back-end performance or measuring performance across different tools can give wildly varying results. For an example see issue #2724 where the original report of "sluggish" UI behaviour did not show up in the `opencl_profiling` debug figures at all, and was fixed by changing the relationship of the front-end and the back-end even though both were performing OK.
 
 ### Further reading
 * darktable-cli [section of the user manual](https://darktable.gitlab.io/doc/en/overview_chapter.html#darktable_cli_commandline_parameters)
