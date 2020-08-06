@@ -6,6 +6,7 @@ Some useful resources to jump into digital color management, editing pipeline, c
 * https://acescentral.com/
 * http://last.hit.bme.hu/download/firtha/video/Colorimetry/Fairchild_M._Color_appearance_models__2005.pdf
 * https://www.handprint.com/HP/WCL/wcolor.html
+* https://www.filmlight.ltd.uk/pdf/whitepapers/FL-TL-TN-0417-StdColourSpaces.pdf
 
 ## Designing vs. hacking
 
