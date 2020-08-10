@@ -74,6 +74,6 @@ The custom has been taken to rename "xxxx RGB" the modules that work internally 
 
 ## Documentation
 
-The documenting work was put on hold, waiting for the PR from @mica that promised to move it from awfull Saxon custom XML format to
+The documenting work was put on hold, waiting for the PR #4921 from @paperdigits that promised to move it from awfull Saxon custom XML format to
 something more contrib-friendly. That PR never made it to core because of translation issues. Meanwhile, new features were not documented.
 Documentation is high-priority for darktable 3.4.
