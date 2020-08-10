@@ -71,3 +71,9 @@ The custom has been taken to rename "xxxx RGB" the modules that work internally 
     2. use JzAzBz space for chroma/luma/hue masking (to generate the alpha mask) but apply the alpha blending in "linear" RGB whenever possible.
 * Notes:
     1. PR #4688 by @hlecleme implements the solutions neatly. Testing and merging this work is high-priority.
+
+## Documentation
+
+The documenting work was put on hold, waiting for the PR from @mica that promised to move it from awfull Saxon custom XML format to
+something more contrib-friendly. That PR never made it to core because of translation issues. Meanwhile, new features were not documented.
+Documentation is high-priority for darktable 3.4.
