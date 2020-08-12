@@ -25,11 +25,13 @@ See also: https://redmine.darktable.org/projects/darktable/wiki/Building_darktab
 When you report a bug, please remember developers are not magicians and are not in front of your desktop. The same error can have multiple causes, and dropping backtraces is usually not enough. To help us understand your problem remotely, please provide as many details as possible, like:
 
 1. the backtrace generated, if possible,
-2. the OS used, its version, the non-standard tweaks you might have done,
+2. the OS used, its version, any non-standard tweaks you might have done,
 3. the hardware used: GPU, CPU, RAM
-4. does your issue arise with or without OpenCL enabled, or both ?
-5. what were you doing when the issue arised ?
-6. if you backup and delete the `~./config/darktable` directory (meaning you reset it to default post-install state), does the issue reproduce ?
+4. does your issue arise with or without OpenCL enabled, or both?
+5. what were you doing when the issue arisen?
+6. if you backup and delete the `~./config/darktable` directory (meaning you reset it to default post-install state), does the issue reproduce?
+7. if issue happens with specific combination of modules/masks etc - attach the XMP file that produces the bug
+8. if issue happens with specific RAW file and XMP combination - attach both
 
 If you compile darktable from the git sources, ensure you recursively removed all the `build` local directory and the `/opt/darktable` install directory before building, because many bugs can come from merging or leftovers issues.
 
@@ -50,6 +52,20 @@ There is duplicated code in the software that could be factorized and put into l
 ### New
 
 See the [developer's guide](https://github.com/darktable-org/darktable/wiki/Developer's-guide) to begin hacking in darktable.
+
+### Finding bug causes
+
+Sometimes it's possible to trace when a bug was introduced via `git bisect`. Most `git bisect` tutorials make it more complicated that it has to be, so here's simplest `git bisect` tutorial:
+1. Let's assume that current git commit you're on exhibits a problem, and you remember for certain that there was no problem on earlier commit. You even checked and know for certain that git commit hash `XXX` worked (eg. you've switched to it, compiled and there was no bug)
+2. start bisect process wit `git bisect start`
+3. mark current commit that exhibits problem as 'bad' with `git bisect bad`
+4. mark known good commit as good with `git bisect good XXX`
+5. now we're doing git bisecting! do a clean compile and check if bug's present
+6. if the bug is present still - mark current iteration as bad with `git bisect bad`, if there's no bug - `git bisect good`
+7. repeat steps 5 and 6 till git spews first known bad commit - that's the cause of the bug! Now you can report that!
+8. to return git to normal mode do `git bisect reset`
+
+After getting accustomed with git bisect you can try advanced tutorials in case there are some uncompilable commits (so need to be skipped) and so on.
 
 ## Proposing features
 
