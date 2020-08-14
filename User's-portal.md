@@ -19,3 +19,7 @@
 In colorbalance, tabs can be used instead of section labels by setting
 `plugins/darkroom/colorbalance/use_notebook=TRUE`
 in `darktablerc`
+
+### selecting red hues in HLS blend mode
+
+Since hue is circular (360 degrees) it's problematic to select red hues in "normal" way. In order to select reds, invert polarity of slider and deselect everything except reds!
