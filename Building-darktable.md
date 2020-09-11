@@ -513,7 +513,7 @@ echo '' | sudo tee -a /usr/local/bin/saxon-xslt
 echo 'exec java -classpath /usr/share/java/saxon.jar com.icl.saxon.StyleSheet "@0"' | sudo tee -a /usr/local/bin/saxon-xslt
 sudo chmod a+x /usr/local/bin/saxon-xslt
 ```
-## Build docs and docs
+## Build source and docs
 
 Once the dependencies are installed, the source can be checked out:
 ```
