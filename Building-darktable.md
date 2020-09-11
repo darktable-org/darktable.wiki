@@ -455,11 +455,9 @@ sudo pacman -S po4a   #if you want to build translated man pages
 Additional saxon6 is required but the installation from AUR does not work and some manuala steps are required.
 
 ```
-sudo mkdir -p /usr/local/share/java/
-sudo unzip saxon6-5-5.zip -d /usr/local/share/java/saxon6-5-5
 cd /usr/share/java
-sudo ln -s /usr/local/share/java/saxon6/saxon.jar
-sudo ln -s /usr/local/share/java/saxon6/saxon-xml-apis.jar
+sudo ln -s /usr/share/java/saxon6/saxon.jar
+sudo ln -s /usr/share/java/saxon6/saxon-xml-apis.jar
 echo '#!/bin/sh' | sudo tee /usr/local/bin/saxon-xslt
 echo '' | sudo tee -a /usr/local/bin/saxon-xslt
 echo 'exec java -classpath /usr/share/java/saxon.jar com.icl.saxon.StyleSheet "@0"' | sudo tee -a /usr/local/bin/saxon-xslt
