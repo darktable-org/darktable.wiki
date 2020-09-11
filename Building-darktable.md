@@ -14,6 +14,7 @@ It contains a lot of outdated information and needs to be updated.
 * [Linux Mint 18](https://github.com/darktable-org/darktable/wiki/Building-darktable#linux-mint-18)
 * [Gentoo Linux](https://github.com/darktable-org/darktable/wiki/Building-darktable#gentoo-linux)
 * [Manjaro Linux 18.0](https://github.com/darktable-org/darktable/wiki/Building-darktable#manjaro-linux-180)
+* [Manjaro Linux 20.0](https://github.com/darktable-org/darktable/wiki/Building-darktable#manjaro-linux-200)
 
 # General build instructions
 First, install git, clone the repo and check out the latest stable release:
@@ -477,7 +478,7 @@ Now set Oracle Java as the default jdk.
 `sudo pacman -S po4a`
 
 # Manjaro Linux 20.0
-* Build status: PASSED
+* Build status: Testing
 
 In addition to the standard installation, the following packages have to be installed.
 
