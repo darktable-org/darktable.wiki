@@ -13,7 +13,6 @@ It contains a lot of outdated information and needs to be updated.
 * [Arch Linux](https://github.com/darktable-org/darktable/wiki/Building-darktable#arch-linux)
 * [Linux Mint 18](https://github.com/darktable-org/darktable/wiki/Building-darktable#linux-mint-18)
 * [Gentoo Linux](https://github.com/darktable-org/darktable/wiki/Building-darktable#gentoo-linux)
-* [Manjaro Linux 18.0](https://github.com/darktable-org/darktable/wiki/Building-darktable#manjaro-linux-180)
 * [Manjaro Linux 20.0](https://github.com/darktable-org/darktable/wiki/Building-darktable#manjaro-linux-200)
 
 # General build instructions
@@ -429,53 +428,6 @@ chmod a+x /usr/local/bin/saxon-xslt
 ## Translated man pages:
 
 `emerge --ask app-text/po4a`
-
-# Manjaro Linux 18.0
-* Build status: Testing
-
-In addition to the standard installation, the following packages have to be installed.
-
-## Minimal dependencies
-```
-sudo pacman -S cmake intltool libcurl-gnutls intltool llvm6 llvm6-libs clang
-```
-## Optional dependencies
-
-In the standard installation of Manjaro all optional packages are already installed for darktable.
-
-## Usermanual
-
-```
-sudo pacman -S gnome-doc-utils fop docbook-xml docbook-xsl
-```
-Additional saxon6 is required but the installation from AUR does not work and saxon6 has to be installed manually.
-
-First download the saxon 6.5 zip file from http://saxon.sourceforge.net/#F6.5.5 and switch to the folder with the downloaded zip file.
-
-Now run the following commands:
-```
-sudo mkdir -p /usr/local/share/java/
-sudo unzip saxon6-5-5.zip -d /usr/local/share/java/saxon6-5-5
-cd /usr/share/java
-sudo ln -s /usr/local/share/java/saxon6-5-5/saxon.jar
-sudo ln -s /usr/local/share/java/saxon6-5-5/saxon-xml-apis.jar
-echo '#!/bin/sh' | sudo tee /usr/local/bin/saxon-xslt
-echo '' | sudo tee -a /usr/local/bin/saxon-xslt
-echo 'exec java -classpath /usr/share/java/saxon.jar com.icl.saxon.StyleSheet "@0"' | sudo tee -a /usr/local/bin/saxon-xslt
-sudo chmod a+x /usr/local/bin/saxon-xslt
-```
-Finally Oracle Java must be installed from AUR and set as default.
-
-`sudo yaourt jdk`
-Check which jdk has been installed in your system.
-
-`archlinux-java status`
-Now set Oracle Java as the default jdk.
-
-`sudo archlinux-java set java-11-jdk`
-## Translated man pages
-
-`sudo pacman -S po4a`
 
 # Manjaro Linux 20.0
 * Build status: Testing
