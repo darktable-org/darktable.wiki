@@ -2,8 +2,7 @@ Welcome to the darktable wiki! It's currently in construction.
 
 ## Building darktable
 
-For now, see : https://redmine.darktable.org/projects/darktable/wiki/Building_darktable_22
-(to be migrated here and updated).
+For now, see : [Building darktable](https://github.com/darktable-org/darktable/wiki/Building-darktable) (migrated from redmine, needs to be updated).
 
 Before testing the development version, remember to keep frequent backups of the following files in your `~./config/darktable` directory:
 
@@ -15,7 +14,7 @@ Errors during building are usually related to missing dependencies. If the compi
 
 ## Distribution-specific build instructions
 
-See also: https://redmine.darktable.org/projects/darktable/wiki/Building_darktable_22
+See also: [Building darktable](https://github.com/darktable-org/darktable/wiki/Building-darktable)
 
 * [[Ubuntu 18.04|Build instructions for Ubuntu 18.04]]
 * [[Fedora|Build instructions for Fedora]]
