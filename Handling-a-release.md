@@ -7,7 +7,7 @@ The standard release is on Dec 25. A count down from this target date gives:
   - only fixes are accepted pass this date
 
 - RC _n_ : just after the feature freeze
-  - the RC_n_ releases can be created
+  - the RC _n_ releases can be created
   - a tag is created on the master branch : **release-x.y.0rc0**
   - RELEASE_NOTES & AUTHORS updated
   - created when needed until full freeze
