@@ -13,7 +13,7 @@ It contains a lot of outdated information and needs to be updated.
 * [Arch Linux](https://github.com/darktable-org/darktable/wiki/Building-darktable#arch-linux)
 * [Linux Mint 18](https://github.com/darktable-org/darktable/wiki/Building-darktable#linux-mint-18)
 * [Gentoo Linux](https://github.com/darktable-org/darktable/wiki/Building-darktable#gentoo-linux)
-* [Manjaro Linux 20.0](https://github.com/darktable-org/darktable/wiki/Building-darktable#manjaro-linux-200)
+* [Manjaro Linux 20.1](https://github.com/darktable-org/darktable/wiki/Building-darktable#manjaro-linux-201)
 
 # General build instructions
 First, install git, clone the repo and check out the latest stable release:
@@ -429,20 +429,20 @@ chmod a+x /usr/local/bin/saxon-xslt
 
 `emerge --ask app-text/po4a`
 
-# Manjaro Linux 20.0
-* Build status: Testing
+# Manjaro Linux 20.1
+* Build status: PASSED
 
 In addition to the standard installation, the following packages have to be installed.
 
 ## Minimal dependencies
 ```
 sudo pacman -Syyu
-sudo pacman -S base-devel cmake intltool lensfun curl exiv2 lcms2 librsvg libxslt sqlite pugixml llvm llvm-libs
-sudo pacman -S openexr libwebp graphicsmagick libcups libsoup libgphoto2 sdl mesa-libgl dbus-glib osm-gps-map 
+sudo pacman -S base-devel cmake intltool sqlite pugixml exiv2 lcms2 librsvg
 ```
 ## Optional dependencies
 ```
-sudo pacman -S libavif colord-gtk gmic lua53 gmic 
+sudo pacman -S openexr libwebp graphicsmagick libcups libsoup libgphoto2 sdl mesa-libgl dbus-glib osm-gps-map 
+sudo pacman -S lensfun curl libxslt llvm llvm-libs libavif colord-gtk gmic lua53 gmic 
 ```
 
 ## Usermanual
@@ -467,8 +467,7 @@ sudo chmod a+x /usr/local/bin/saxon-xslt
 
 Once the dependencies are installed, the source can be checked out:
 ```
-mkdir ~/git 
-git clone --resuce-submodules https://github.com/darktable-org/darktable.git ~/git/darktable
+git clone --recurse-submodules https://github.com/darktable-org/darktable.git ~/git/darktable
 cd ~/git/darktable
 ./build.sh
 ./build-doc.sh    #if you want to build the docs
