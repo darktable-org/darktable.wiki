@@ -6,8 +6,8 @@ The standard release is on Dec 25. A count down from this target date gives:
   - no more feature added into darktable
   - only fixes are accepted pass this date
 
-- RC<n> : just after the feature freeze
-  - the RC<n> releases can be created
+- RC_n_ : just after the feature freeze
+  - the RC_n_ releases can be created
   - a tag is created on the master branch : **release-x.y.0rc0**
   - RELEASE_NOTES & AUTHORS updated
   - created when needed until full freeze
