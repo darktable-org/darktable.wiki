@@ -2,18 +2,18 @@ NOTE: This information was migrated from https://redmine.darktable.org/projects/
 It contains a lot of outdated information and needs to be updated.
 
 # Table of contents
-* [General build instructions](https://github.com/darktable-org/darktable/wiki/Building-darktable#general-build-instructions)
-* [Ubuntu 15.10](https://github.com/darktable-org/darktable/wiki/Building-darktable#ubuntu-1510)
-* [Ubuntu 16.04](https://github.com/darktable-org/darktable/wiki/Building-darktable#ubuntu-1604)
-* [Ubuntu 16.10](https://github.com/darktable-org/darktable/wiki/Building-darktable#ubuntu-1610)
-* [Ubuntu 17.04 and 17.10](https://github.com/darktable-org/darktable/wiki/Building-darktable#ubuntu-1704-and-1710)
-* [Fedora 24 and 25](https://github.com/darktable-org/darktable/wiki/Building-darktable#fedora-24-and-25)
-* [openSUSE](https://github.com/darktable-org/darktable/wiki/Building-darktable#opensuse)
-* [Debian 8 Jessie](https://github.com/darktable-org/darktable/wiki/Building-darktable#debian-8-jessie)
-* [Arch Linux](https://github.com/darktable-org/darktable/wiki/Building-darktable#arch-linux)
-* [Linux Mint 18](https://github.com/darktable-org/darktable/wiki/Building-darktable#linux-mint-18)
-* [Gentoo Linux](https://github.com/darktable-org/darktable/wiki/Building-darktable#gentoo-linux)
-* [Manjaro Linux 20.1](https://github.com/darktable-org/darktable/wiki/Building-darktable#manjaro-linux-201)
+* [General build instructions](#general-build-instructions)
+* [Ubuntu 15.10](#ubuntu-1510)
+* [Ubuntu 16.04](#ubuntu-1604)
+* [Ubuntu 16.10](#ubuntu-1610)
+* [Ubuntu 17.04 and 17.10](#ubuntu-1704-and-1710)
+* [Fedora 24 and 25](#fedora-24-and-25)
+* [openSUSE](#opensuse)
+* [Debian 8 Jessie](#debian-8-jessie)
+* [Arch Linux](#arch-linux)
+* [Linux Mint 18](#linux-mint-18)
+* [Gentoo Linux](#gentoo-linux)
+* [Manjaro Linux 18.0](#manjaro-linux-180)
 
 # General build instructions
 First, install git, clone the repo and check out the latest stable release:
