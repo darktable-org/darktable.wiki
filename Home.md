@@ -16,8 +16,9 @@ Errors during building are usually related to missing dependencies. If the compi
 
 See also: [Building darktable](https://github.com/darktable-org/darktable/wiki/Building-darktable)
 
-* [[Ubuntu 18.04|Build instructions for Ubuntu 18.04]]
+* [[Ubuntu|Build instructions for Ubuntu]]
 * [[Fedora|Build instructions for Fedora]]
+* [[Manjaro|Build instructions for Manjaro]]
 
 ## Reporting bugs
 
