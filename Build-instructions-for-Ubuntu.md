@@ -1,4 +1,4 @@
-ee also the old version: https://redmine.darktable.org/projects/darktable/wiki/Building_darktable_22
+See also the old version migrated from redmine: [[Building-darktable]]
 
 ### Install prerequisites
 
