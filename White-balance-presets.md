@@ -20,6 +20,8 @@ Both scripts require `exiftool` utility.
 
 First things first: the content of images doesn't matter at all for white balance presets extraction. You can even have the cap on :wink: Only make sure you are shooting in RAW.
 
+It should be noted that some cameras (like Sony Alpha series) will adjust the WB coefficients slightly depending on which lens is attached to the camera. Therefore, to get the most generic set of WB presets, it is recommended to make the test shots with no lens attached to the camera (you should of course put a cap on the camera body to pretect your sensor).
+
 There are 2 ways of getting the presets: Non-finetuned and finetuned. We prefer to have finetuned presets as this allows more control in darktable.
 
 ### Non-finetuned
