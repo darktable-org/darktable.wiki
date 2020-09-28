@@ -16,31 +16,30 @@ It contains a lot of outdated information and needs to be updated.
 * [Manjaro Linux 18.0](#manjaro-linux-180)
 
 # General build instructions
-First, install git, clone the repo and check out the latest stable release:
+
+First, install git, clone the repository and check out the latest stable release:
+
 ```
 git clone https://github.com/darktable-org/darktable.git
 cd darktable
-git tag # find the latest 2.2 release, e.g. release-2.2.0
-git checkout release-2.2.0
+git submodule init
+git submodule update
+
+# Stay on the master branch to compile latest development version, or
+# find the latest release, e.g. release-3.2.1:
+git checkout release-3.2.1
 ```
 Then install the dependencies (listed below) and build:
 
-`./build.sh`
-To build the usermanual:
-
-`./build-doc.sh`
 ```
-cd build
-make darktable-usermanual
+./build.sh
 ```
 
-To additionally build the lua-api manual
+To build all the docs (must be run after `./build.sh` script):
 
-`make darktable-lua-api`
-
-To build all the docs:
-
-`./build-doc.sh` (must be run after `./build.sh` script) 
+```
+./build-doc.sh
+``` 
 
 # Ubuntu 15.10
 Note: including this in order to support those with AMD graphics cards that require the fglrx driver - no longer supported on Ubuntu 16.04 or above.
