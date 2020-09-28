@@ -7,7 +7,7 @@ It contains a lot of outdated information and needs to be updated.
 * [Ubuntu 16.04](#ubuntu-1604)
 * [Ubuntu 16.10](#ubuntu-1610)
 * [Ubuntu 17.04 and 17.10](#ubuntu-1704-and-1710)
-* [Fedora 24 and 25](#fedora-24-and-25)
+* [Fedora](#fedora)
 * [openSUSE](#opensuse)
 * [Debian 8 Jessie](#debian-8-jessie)
 * [Arch Linux](#arch-linux)
@@ -139,9 +139,9 @@ sudo apt-get install libgphoto2-dev libsoup2.4-dev libopenexr-dev libwebp-dev li
 
 `sudo apt-get install po4a`
 
-# Fedora 32
+# Fedora
 
-* Tested with 3.2.1
+NOTE: Tested with 3.2.1 on Fedora 32.
 
 NOTE: This very likely works for older Fedora versions too.
 
@@ -163,7 +163,7 @@ For the 3D Lut module (comes with a lot of dependencies):
 sudo dnf install gmic-devel
 ```
 
-On Fedora 33+:
+On Fedora 33+ (on Fedora 32 you need to compile libavif manually):
 
 ```
 sudo dnf install libavif-devel
