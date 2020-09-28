@@ -139,45 +139,47 @@ sudo apt-get install libgphoto2-dev libsoup2.4-dev libopenexr-dev libwebp-dev li
 
 `sudo apt-get install po4a`
 
-# Fedora 24 and 25
-* Build status 24: PASS
-* Build status 25: PASS
+# Fedora 32
 
-## Minimal dependencies:
-```
-sudo dnf install cmake gcc-c++ intltool gtk3-devel libxml2-devel lensfun-devel librsvg2-devel sqlite-devel libcurl-devel libjpeg-turbo-devel libtiff-devel lcms2-devel json-glib-devel exiv2-devel pugixml-devel libxslt
-```
+* Tested with 3.2.1
 
-## Optional dependenies:
+NOTE: This very likely works for older Fedora versions too.
 
-Note: LLVM 3.9+ is not available on Fedora, so test-compilation of OpenCL programs can not be done.
+## Minimal dependencies
 
 ```
-sudo dnf install libgphoto2-devel OpenEXR-devel libwebp-devel flickcurl-devel openjpeg-devel openjpeg2-devel libsecret-devel GraphicsMagick-devel osm-gps-map-devel colord-devel colord-gtk-devel cups-devel python3-jsonschema
+sudo dnf install gcc-c++ cmake make perl intltool libxslt zlib-devel gtk3-devel libxml2-devel sqlite-devel librsvg2-devel libcurl-devel libjpeg-turbo-devel libtiff-devel lcms2-devel json-glib-devel exiv2-devel pugixml-devel
 ```
 
-Create CLI script for jsonschema:
-```
-echo "#! /usr/bin/python3
-# EASY-INSTALL-ENTRY-SCRIPT: 'jsonschema==2.5.1','console_scripts','jsonschema'
-__requires__ = 'jsonschema==2.5.1'
-import sys
-from pkg_resources import load_entry_point
+## Optional dependencies
 
-if __name__ == '__main__':
-    sys.exit(
-        load_entry_point('jsonschema==2.5.1', 'console_scripts', 'jsonschema')()
-    )" | sudo tee /usr/local/bin/jsonschema
-sudo chmod +x /usr/local/bin/jsonschema
+```
+sudo dnf install lensfun-devel libgphoto2-devel OpenEXR-devel libwebp-devel openjpeg2-devel libsecret-devel GraphicsMagick-devel iso-codes-devel colord-devel colord-gtk-devel cups-devel osm-gps-map-devel libsoup-devel clang llvm-devel lua-devel desktop-file-utils
 ```
 
-## Usermanual:
+For the 3D Lut module (comes with a lot of dependencies):
 
-`sudo dnf install saxon ImageMagick gnome-doc-utils fop docbook-dtds docbook-style-xsl java-1.8.0-openjdk-devel`
+```
+sudo dnf install gmic-devel
+```
 
-## Translated man pages:
+On Fedora 33+:
 
-`sudo dnf install po4a`
+```
+sudo dnf install libavif-devel
+```
+
+## Usermanual
+
+```
+sudo dnf install ImageMagick gnome-doc-utils fop docbook-dtds docbook-style-xsl java-1.8.0-openjdk-devel
+```
+
+## Translated man pages
+
+```
+sudo dnf install po4a
+```
 
 # openSUSE
 Binary packages are available for openSUSE and SLE 12.
