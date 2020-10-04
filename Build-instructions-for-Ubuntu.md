@@ -20,7 +20,7 @@ And some useful optional packages with:
 ```
 sudo apt install libgphoto2-dev liblensfun-dev libgmic-dev libcolord-dev libcolord-gtk-dev libgraphicsmagick1-dev liblua5.3-dev
 ```
-(This has been tested with Ubuntu 20.04, might not work on other versions.)
+(This has been tested with Ubuntu 20.04 and Darktable 3.2.1.)
 
 ### Download and extract the latest release
 
