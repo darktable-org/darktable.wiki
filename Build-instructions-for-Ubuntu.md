@@ -11,6 +11,17 @@ sed -e '/^#\sdeb-src /s/^# *//;t;d' "/etc/apt/sources.list" \
        && sudo apt-get build-dep darktable \
   ); sudo rm /etc/apt/sources.list.d/darktable-sources-tmp.list
 ```
+
+Alternatively, you can install the required packages with:
+```
+sudo apt install cmake llvm clang intltool xsltproc libsaxon-java libxml2-utils libimage-exiftool-perl zlib1g-dev libpugixml-dev libjpeg-dev libglib2.0-dev libgtk-3-dev libxml2-dev libsqlite3-dev librsvg2-dev libcurl4-openssl-dev libtiff-dev liblcms2-dev libjson-glib-dev libexiv2-dev
+```
+And some useful optional packages with:
+```
+sudo apt install libgphoto2-dev liblensfun-dev libgmic-dev libcolord-dev libcolord-gtk-dev libgraphicsmagick1-dev liblua5.3-dev
+```
+(This has been tested with Ubuntu 20.04, might not work on other versions.)
+
 ### Download and extract the latest release
 
 Since `perl` is guaranteed to be installed, we can use it to download the latest release.  The `DT_VER` environment variable is only for the purposes of these installation commands, so that the version can be adjusted in a single place.
