@@ -18,13 +18,13 @@ sudo pacman -S lensfun curl libxslt llvm llvm-libs libavif colord-gtk gmic lua53
 ```
 
 ## Usermanual
-If you wasnt to build the docs, some additional packages are requied. Note that some of them are not longer available under Manjaro, and so you need to install them from the AUR repsository. For this, you will need to install yay package manager (or equivalent)
+If you want to build the docs, some additional packages are required. Note that some of them are no longer available under Manjaro, and so you need to install them from the AUR repository. For this, you will need to install yay package manager (or equivalent)
 ```
 sudo pacman -S jdk11-openjdk fop imagemagick extra/docbook-xml extra/docbook-xsl perl-pod-parser yay
 yay -S gnome-doc-utils saxon6 saxon-he docbook-xsl-saxon
 sudo pacman -S po4a   #if you want to build translated man pages
 ```
-Additional saxon6 is required but the installation from AUR does not work and some manuala steps are required.
+Additionally, saxon6 is required but the installation from AUR does not work and some manual steps are required.
 
 ```
 cd /usr/share/java
