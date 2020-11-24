@@ -9,20 +9,20 @@ In addition to the standard installation, the following packages have to be inst
 ## Minimal dependencies
 ```
 sudo pacman -Syyu
-sudo pacman -S base-devel cmake intltool sqlite pugixml exiv2 lcms2 librsvg
+sudo pacman -S --needed base-devel cmake intltool sqlite pugixml exiv2 lcms2 librsvg
 ```
 ## Optional dependencies
 ```
-sudo pacman -S openexr libwebp graphicsmagick libcups libsoup libgphoto2 sdl mesa-libgl dbus-glib osm-gps-map 
-sudo pacman -S lensfun curl libxslt llvm llvm-libs libavif colord-gtk gmic lua53 gmic 
+sudo pacman -S --needed openexr libwebp graphicsmagick libcups libsoup libgphoto2 sdl mesa-libgl dbus-glib osm-gps-map 
+sudo pacman -S --needed lensfun curl libxslt llvm llvm-libs libavif colord-gtk gmic lua53 gmic 
 ```
 
 ## Usermanual
 If you want to build the docs, some additional packages are required. Note that some of them are no longer available under Manjaro, and so you need to install them from the AUR repository. For this, you will need to install yay package manager (or equivalent)
 ```
-sudo pacman -S jdk11-openjdk fop imagemagick extra/docbook-xml extra/docbook-xsl perl-pod-parser yay
-yay -S gnome-doc-utils saxon6 saxon-he docbook-xsl-saxon
-sudo pacman -S po4a   #if you want to build translated man pages
+sudo pacman -S --needed jdk11-openjdk fop imagemagick extra/docbook-xml extra/docbook-xsl perl-pod-parser yay
+yay -S --needed gnome-doc-utils saxon6 saxon-he docbook-xsl-saxon
+sudo pacman -S --needed po4a   #if you want to build translated man pages
 ```
 Additionally, saxon6 is required but the installation from AUR does not work and some manual steps are required.
 
