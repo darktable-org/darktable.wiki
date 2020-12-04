@@ -7,7 +7,7 @@ It contains a lot of outdated information and needs to be updated.
 * [Ubuntu 16.04](#ubuntu-1604)
 * [Ubuntu 16.10](#ubuntu-1610)
 * [Ubuntu 17.04 and 17.10](#ubuntu-1704-and-1710)
-* [Ubuntu 20.04.1](#ubuntu-2004)
+* [Ubuntu 20.04.1 and 20.10](#ubuntu-2004-and-2010)
 * [Fedora](#fedora)
 * [openSUSE](#opensuse)
 * [Debian 8 Jessie](#debian-8-jessie)
@@ -139,8 +139,9 @@ sudo apt-get install libgphoto2-dev libsoup2.4-dev libopenexr-dev libwebp-dev li
 
 `sudo apt-get install po4a`
 
-# Ubuntu 20.04.1
+# Ubuntu 20.04.1 and 20.10
 
+* Build status: PASS
 * Tested with darktable 3.2.1
 
 ## Minimal dependencies:
@@ -150,12 +151,12 @@ sudo apt-get install gcc g++ cmake intltool xsltproc libgtk-3-dev libxml2-utils 
 ```
 ## Optional dependencies:
 ```
-sudo apt-get install libgphoto2-dev libsoup2.4-dev libopenexr-dev libwebp-dev libopenjp2-7-dev libsecret-1-dev libgraphicsmagick1-dev libcolord-dev libcolord-gtk-dev libcups2-dev libosmgpsmap-1.0-dev libopenjp2-7-dev python3-jsonschema llvm10-dev clang libimage-exiftool-perl liblua5.3-dev libsaxon-java openjdk-14-jre imagemagick fop po4a
+sudo apt-get install libgphoto2-dev libsoup2.4-dev libopenexr-dev libwebp-dev libopenjp2-7-dev libsecret-1-dev libgraphicsmagick1-dev libcolord-dev libcolord-gtk-dev libcups2-dev libosmgpsmap-1.0-dev libopenjp2-7-dev python3-jsonschema llvm-10-dev clang libimage-exiftool-perl liblua5.3-dev libsaxon-java openjdk-14-jre imagemagick fop po4a
 ```
 
 ## Notes:
-The following two optional dependencies can't be installed using oficial repository (but can be done manualy or using other repositories):
-* Ubuntu 20.04 ships with libgmic-dev 2.4.5 and darktable requires >= 2.7, so it can't be installed using official's repository.
+The following two optional dependencies can't be installed using official repository (but can be done manually or using other repositories):
+* Ubuntu 20.04 and 20.10 ship with libgmic-dev 2.4.5 and darktable requires >= 2.7, so it can't be installed using official's repository.
 * libavif is available with the package libavif-dev, but only available on Ubuntu hirsute (future version of Ubuntu)
 
 # Fedora
