@@ -7,7 +7,7 @@ It contains a lot of outdated information and needs to be updated.
 * [Ubuntu 16.04](#ubuntu-1604)
 * [Ubuntu 16.10](#ubuntu-1610)
 * [Ubuntu 17.04 and 17.10](#ubuntu-1704-and-1710)
-* [Ubuntu 20.04.1 and 20.10](#ubuntu-2004-and-2010)
+* [Ubuntu 20.04.1 and 20.10](#ubuntu-20041-and-2010)
 * [Fedora](#fedora)
 * [openSUSE](#opensuse)
 * [Debian 8 Jessie](#debian-8-jessie)
