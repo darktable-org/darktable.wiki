@@ -161,7 +161,7 @@ The following two optional dependencies can't be installed using official reposi
 
 # Fedora
 
-NOTE: Tested with 3.2.1 on Fedora 32.
+NOTE: Tested with 3.2.1 on Fedora 32 and Fedora 33.
 
 NOTE: This very likely works for older Fedora versions too.
 
