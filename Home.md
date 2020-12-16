@@ -41,6 +41,9 @@ If you compile darktable from the git sources, ensure you recursively removed al
 
 Try building pull requests (in sandboxes, or backup your config files first — see above), and give feedback on them or report bugs. Build the master and report bugs or performance dropdowns.
 
+Another easy task is to maintain the translation for your language, see
+[Translate your language](https://github.com/darktable-org/darktable/wiki/Translations)
+
 ### Medium
 
 There are lots of rough corners in darktable regarding UI glitches (GTK, Cairo) and many bugs affect them. Also, usability and ergonomics could be improved. The darktable project can count on several scientists for the image processing parts, but lacks graphists and UI designers to help building clear interfaces.
