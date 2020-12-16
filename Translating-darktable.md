@@ -1,3 +1,5 @@
+# By cloning the repository
+
 Translatable strings are tagged in the C source code, so they can automatically be fetched and compiled into a translation database. The translations are stored in `po`.
 
 1. Get darktable repository with [Git](https://git-scm.com/) (*git needs to be installed on your computer*):
@@ -25,3 +27,8 @@ From that point, you only need to deal with Poedit to translate strings, command
 5. Save the `.po` file from Poedit and send it to us, either by:
    * opening a [https://github.com/darktable-org/darktable/pulls](pull request)
    * mailing it as attachment to `darktable-dev@lists.darktable.org`
+
+# Without cloning
+
+An alternative solution without cloning the repository can be found here,
+[Translation](https://github.com/darktable-org/darktable/wiki/Translations). This may be easier when the goal is to only work on translation.
