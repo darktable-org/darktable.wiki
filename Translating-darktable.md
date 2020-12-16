@@ -1,9 +1,9 @@
-Translatable strings are tagged in the C source code, so they can automatically be fetched and compiled into a translation database. The translations are stored in `src/po`.
+Translatable strings are tagged in the C source code, so they can automatically be fetched and compiled into a translation database. The translations are stored in `po`.
 
 1. Get darktable repository with [Git](https://git-scm.com/) (*git needs to be installed on your computer*):
 ```bash
 $ git clone https://github.com/darktable-org/darktable.git
-$ cd darktable/src/po
+$ cd darktable/po
 ```
 
 2. Update the translatable strings from the C and C++ source code with [intltool](https://command-not-found.com/intltool-update) (*which needs to be installed on your computer too*):
