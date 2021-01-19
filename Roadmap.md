@@ -31,49 +31,9 @@ The custom has been taken to rename "xxxx RGB" the modules that work internally 
 * Notes:
     1. discussions with @sobotka and @aurelienpierre need to converge to some rational solution to achieve a sensible color correction in this module.
 
-### Tone equalizer
-
-* Problems:
-    1. the guided filter does not blur the highlights and the lowlights uniformly, lowlights are blurred much more.
-* Solutions:
-    1. an exposure-invariant guided filter is being developed by @rawfiner and @aurelienpierre and needs extensive tests.
-
-### Channel mixer
-
-* Problems:
-    1. mistakes have been founds in the computations, leading to wrong computations (erroneous parentheses)
-    2. RGB values are clipped between 0 and 1.
-* Solutions:
-    1. fix mistakes: PR #5106 by @mtvoid.
-    2. rewrite a scene-referred able channelmixer RGB: PR #4940 by @aurelienpierre.
-
-### Filmic RGB
-
-* Problems:
-    1. OpenCL kernels for the v4 are not provided.
-* Solutions:
-    1. PR #5762 by @aurelienpierre adds OpenCL support.
-
 ### Low-pass, High-pass and contrast equalizer
 
 * Problems:
    1. use Lab color space internally, which is not suited with their physically-defined operations.
 * Solutions:
    1. convert to linear Yxy space before applying the algorithms. The rest of the algorithms should not be affected since Yxy follows the same logic as Lab for the chroma/luma separation.
-
-### Masking & Blending API
-
-* Problems:
-    1. blending operations clip RGB values between 0 and 1.
-    2. masking operations in Lab/Lch are poorly suited to HDR scenes.
-* Solutions:
-    1. clip RGB blending operations only for negative values.
-    2. use JzAzBz space for chroma/luma/hue masking (to generate the alpha mask) but apply the alpha blending in "linear" RGB whenever possible.
-* Notes:
-    1. PR #4688 by @hlecleme implements the solutions neatly. Testing and merging this work is high-priority.
-
-## Documentation
-
-The documenting work was put on hold, waiting for the PR #4921 from @paperdigits that promised to move it from awfull Saxon custom XML format to
-something more contrib-friendly. That PR never made it to core because of translation issues. Meanwhile, new features were not documented.
-Documentation is high-priority for darktable 3.4.
