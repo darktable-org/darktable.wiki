@@ -27,8 +27,8 @@ git submodule init
 git submodule update
 
 # Stay on the master branch to compile latest development version, or
-# find the latest release, e.g. release-3.2.1:
-git checkout release-3.2.1
+# find the latest release, e.g. release-3.4.0:
+git checkout release-3.4.0
 ```
 Then install the dependencies (listed below) and build:
 
