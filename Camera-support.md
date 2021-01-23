@@ -15,6 +15,7 @@ We are looking for shots that are:
 - Image in focus and properly exposed
 - Landscape orientation
 - Base ISO
+- Properly exposed
 
 If your camera produces several types of RAWs (like different bit depths, compressed, etc) please do shots using all those types of exactly same content with same exposure params, settings etc.
 
