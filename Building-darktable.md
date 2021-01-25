@@ -142,7 +142,7 @@ sudo apt-get install libgphoto2-dev libsoup2.4-dev libopenexr-dev libwebp-dev li
 # Ubuntu 20.04.1 and 20.10
 
 * Build status: PASS
-* Tested with darktable 3.2.1
+* Tested with darktable 3.2.1 and darktable 3.4
 
 ## Minimal dependencies:
 
