@@ -19,6 +19,7 @@ See also: [Building darktable](https://github.com/darktable-org/darktable/wiki/B
 * [[Ubuntu|Build instructions for Ubuntu]]
 * [[Fedora|Build instructions for Fedora]]
 * [[Manjaro|Build instructions for Manjaro]]
+* [[Mint|Build instructions for Mint]]
 
 ## Reporting bugs
 
