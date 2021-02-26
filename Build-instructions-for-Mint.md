@@ -1,3 +1,5 @@
+[Spanish version of this article can be found here](https://foro.darktable.org.es/t/compilar-en-linux-mint/33)
+
 Steps to build and install darktable from source on Linux Mint.
 
 # Tested versions
