@@ -2,7 +2,7 @@ darktable's DNA is anarchy and personal projects. However, given the recent incr
 
 ## Full RGB scene-linear workflow
 
-The benefits of the scene-linear workflow is to provide consistent blurs, alpha blending (for masks), and intensity-scalable filters that can work for HDR and SDR as well. It is also the starting point for inter-operability with compositing and painting software operating in scene-referred (Blender, Natron, Krita, etc.) and HDR screen support. 
+The benefits of the scene-linear workflow is to provide consistent blurs, alpha blending (for masks), and intensity-scalable filters that can work for HDR and SDR as well. It is also the starting point for inter-operability with compositing and painting software operating in scene-referred ([Blender](https://en.wikipedia.org/wiki/Blender_(software)), [Natron](https://en.wikipedia.org/wiki/Natron_%28software%29), [Krita](https://en.wikipedia.org/wiki/Krita), etc.) and HDR screen support. 
 
 Each module can now declare its internal color space (Lab or RGB) and the pixel pipeline has an internal way of converting Lab <-> RGB between modules when needed. 
 
