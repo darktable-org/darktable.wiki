@@ -144,6 +144,7 @@ To facilitate collaboration, a coding style guide is in order.
 
 Defined by use so far:
 
+* use american-english spelling, especially for user-visible strings
 * spaces instead of tabs
 * shiftwidth=2
 * remove trailing white space
