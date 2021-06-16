@@ -1,7 +1,7 @@
 ### 1. Discuss your planned changes (if you want feedback)
 
+* On [IRC](https://github.com/darktable-org/darktable/wiki/Darktable-IRC)
 * On the developer mailing list
-* On IRC
 
 Of course you can start coding without talking to us beforehand but be prepared that you might waste your time that way. We won't accept every patch just because it's there.
 
