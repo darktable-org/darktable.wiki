@@ -1,7 +1,9 @@
 # IRC Channel
 
 You will find us at _irc.oftc.net_, channel _#darktable_.
+
 If you use matrix, the OFTC IRC bridge should out of the box, the address is `#_oftc_#darktable:matrix.org`
+
 There is a [web interface](https://webchat.oftc.net/?channels=%23darktable) available for those not having irc client
 
 ## IRC Bot
