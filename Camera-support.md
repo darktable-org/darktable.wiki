@@ -27,6 +27,10 @@ Upload your samples to https://raw.pixls.us/
 
 Also, check this thread periodically: https://discuss.pixls.us/t/raw-samples-wanted/5420?u=lebedevri
 
+Once you've uploaded full set of samples, please open new [Camera support request](https://github.com/darktable-org/darktable/issues/new?assignees=LebedevRI&labels=scope%3A+camera+support&template=new_camera_support.md&title=%3CEnter+your+camera+name+here%3E).
+
+Please keep in mind that providing support for RAWs is lengthy process, so before starting check if somebody else already had uploaded samples and filled appropriate issues. Check also closed issues because between darktable release and now the support might have already landed and so you'd be unnecessarily making all the work.
+
 ## White balance presets
 
 In order to get your camera's white balance presets in darktable's white balance module, please follow the steps described in our [white balance presets wiki](https://github.com/darktable-org/darktable/wiki/White-balance-presets)
