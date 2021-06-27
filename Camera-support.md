@@ -54,13 +54,15 @@ If it isn't - follow [creating lens calibration data for lensfun](https://pixls.
 
 ## Base curve
 
+**NOTE:** Starting from darktable 3.6 scene refered workflow (based on filmic rgb instead of basecurve) is the default one.
+
 the purpose of the basecurve is to make the otherwise scene-referred linear (linear raw rgb) color look good on your output devices. 
 
 in darktable we try to match approximately how vendors process their images by guessing the basecurves visually/manually. if your camera is not supported yet or you don’t like the result or just want to play with it, there is also a way to measure the basecurve from a raw and jpg pair.
 
 To get best results, use similar pattern as in _Noise profiles_ section for shooting sample image. 
 
-Remember to disable all "enhancements" your cammera offer and shoot using camera default image style (usually called "standard")
+Remember to disable all "enhancements" your camera offer and shoot using camera default image style (usually called "standard")
 
 And finally - follow [basecurves tutorial](https://www.darktable.org/2013/10/about-basecurves/) on darktable website.
 
