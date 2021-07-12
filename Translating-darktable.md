@@ -25,7 +25,7 @@ $ poedit CODE.po
 From that point, you only need to deal with Poedit to translate strings, command line work is done.
 
 5. Save the `.po` file from Poedit and send it to us, either by:
-   * opening a [https://github.com/darktable-org/darktable/pulls](pull request)
+   * opening a [pull request](https://github.com/darktable-org/darktable/pulls)
    * mailing it as attachment to `darktable-dev@lists.darktable.org`
 
 # Without cloning
