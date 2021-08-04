@@ -3,7 +3,8 @@
 Steps to build and install darktable from source on Linux Mint.
 
 # Tested versions
-* Tested with Darktable 3.4.1 and Linux Mint 20.1
+* Tested with darktable 3.4.1 and Linux Mint 20.1
+* Tested with darktable 3.6.0 and Linux Mint 20.2
 
 # Install Dependencies
 
