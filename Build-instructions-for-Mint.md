@@ -14,7 +14,7 @@ Install minimal dependencies:
 sudo apt get udo apt-get install gcc g++ cmake intltool xsltproc libgtk-3-dev libxml2-utils libxml2-dev liblensfun-dev librsvg2-dev libsqlite3-dev libcurl4-gnutls-dev libjpeg-dev libtiff5-dev liblcms2-dev libjson-glib-dev libexiv2-dev libpugixml-dev git
 ~~~~
 
-Install optional dependencies. Highly recommended if you want a full darktable instalation. 
+Install optional dependencies. Highly recommended if you want a full darktable installation. 
 This will install all optional dependencies except GMIC and LIBAVIF for the following reasons:
 * Mint 20.1 ships with libgmic-dev 2.4.5 and darktable requires >= 2.7, so it can't be installed using official repository.
 * The package libavif-dev still doesn't support AVIF enconding on Debian based distributions using official repository. 
