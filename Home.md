@@ -4,6 +4,8 @@ Welcome to the darktable wiki! It's currently in construction.
 
 For now, see : [Building darktable](https://github.com/darktable-org/darktable/wiki/Building-darktable) (migrated from redmine, needs to be updated).
 
+See also : [Building darktable using SCBI](https://github.com/darktable-org/darktable/wiki/Getting-started)
+
 Before testing the development version, remember to keep frequent backups of the following files in your `~/.config/darktable` directory:
 
 * darktablerc
