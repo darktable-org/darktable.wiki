@@ -38,6 +38,21 @@ When you report a bug, please remember developers are not magicians and are not 
 
 If you compile darktable from the git sources, ensure you recursively removed all the `build` local directory and the `/opt/darktable` install directory before building, because many bugs can come from merging or leftovers issues.
 
+### How to produce a backtrace:
+
+Pascal recorded a detailed [screencast](https://encrypted.pcode.nl/blog/2010/08/31/contributing-backtraces/) describing the procedure. For convenience here are the minimal steps:
+
+    $ cmake ..
+    $ make && sudo make install
+    $ gdb darktable
+    ... crash dt here ...
+    (gdb) set pagination off
+    (gdb) set logging file gdb.txt
+    (gdb) set logging on
+    (gdb) thread apply all bt full
+
+Post the backtrace written to `gdb.txt` along with your bugreport. Or even better: Try a few prints and figure out what seems to be the problem. Best: Fix it and supply a patch!
+
 ## Contributing
 
 ### Easy
