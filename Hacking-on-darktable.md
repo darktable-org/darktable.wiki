@@ -20,7 +20,7 @@ https://github.com/darktable-org/darktable
 
 ### 5. Add a remote ref to upstream, for pulling future updates
 
-`$ git remote add upstream git://github.com/darktable-org/darktable.git`
+`$ git remote add upstream https://github.com/darktable-org/darktable.git`
 
 ### 6. As a precaution, disable merge commits to your master
 
