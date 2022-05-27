@@ -1,5 +1,7 @@
 # To translate darktable.
 
+If you are a first contributor, the first important step is to contact previous translators to coordinate the work with them.
+
 ## Translate strings
 
 Get the po file for your language from the repository: 
