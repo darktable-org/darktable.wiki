@@ -1,3 +1,7 @@
+# Working on a translation
+
+If you are a first contributor, the first important step is to contact previous translators to coordinate the work with them.
+
 # By cloning the repository
 
 Translatable strings are tagged in the C source code, so they can automatically be fetched and compiled into a translation database. The translations are stored in `po`.
