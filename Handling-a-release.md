@@ -1,6 +1,6 @@
 Preparing a release needs some time and a proper calendar.
 
-The standard releases are on Dec 25 and towards the end of June. A count down from these target dates gives:
+The standard releases are on June 21 for the summer release and December 21 for the winter release.. A count down from these target dates gives:
 
 - **feature freeze** : ~W-6 / mid-May / mid-November
   - no more features added to darktable
@@ -17,4 +17,4 @@ The standard releases are on Dec 25 and towards the end of June. A count down fr
   - a tarball is created
   - the packagers can start building the binaries (Linux, Windows, MacOS)
 
-- **final release** : End June / Dec 25th
+- **final release** (on the solstices) : June 21st (summer release) / Dec 21st (winter release).
