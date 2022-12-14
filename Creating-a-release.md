@@ -43,6 +43,10 @@ Check that the output seems ok based on the last committed translations. If ok, 
 
 `$ git commit -a -m "remove uncomplete translations for 4.2 release."`
 
+Generate again the script to get a clean list of the translation for the release and cut&paste them into `RELEASE_NOTES.md`.
+
+`$ ./tools/release/generate-translation.sh`
+
 # Create the release tarball
 
 The tag must be signed.
