@@ -1,0 +1,74 @@
+# Finalizing the release notes
+
+This will be the message copied/pasted into GitHub, sent to dt-dev and dt-user mailing-list and also the content of the dtorg new.
+
+### For counting commits:
+
+`$ ./tools/release/generate-commit-counts.sh release-4.1.0`
+
+### For counting PR:
+is:pr is:closed milestone:4.2 
+
+### For counting issues:
+is:issue is:closed milestone:4.2
+
+The new camera supported (copy/paste to end of RELEASE_NOTES.md):
+
+`$ tools/check_camera_support --compare release-4.0.1 HEAD`
+
+(Note that since the White Balance presets have been moved to a separate JSON file
+it wont be retrieved here).
+
+# Generate the AUTHORS file
+
+`$ ./tools/release/generate-authors.sh release-4.0.1 HEAD > AUTHORS`
+
+# Create the release branch
+
+`$ git branch darktable-4.2.x`
+
+# Create the tag of the base branch for darktable-4.2.x
+
+`$ git tag -s -a release-4.3.0 -m "the beginning of 4.3 dev cycle"`
+
+# Move to release branch and clean-up unfinished translations
+
+`$ git checkout darktable-4.2.x`
+
+`$ ./tools/release/generate-translation.sh`
+
+Check that the output seems ok based on the last committed translations. If ok, actualy do removed them:
+
+`$ ./tools/release/generate-translation.sh DO`
+
+`$ git commit -a -m "remove uncomplete translations for 4.2 release."`
+
+# Create the release tarball
+
+The tag must be signed.
+
+`$ git tag -s -a release-4.2.0 -m "darktable 4.2.0 release"`
+
+`$ ./tools/release/create_release.sh`
+
+There is instructions on how to install & run the release. Make sure you install and start it. Ensure that you can load an image and that the release number (top-left) is properly displayed.
+
+# Sign the release tarball
+
+`$ gpg -ab --sign-with <YOUR-KEYID> darktable-4.2.0.tar.xz`
+
+You can verify the signature with:
+
+`$ gpg --verify darktable-4.2.0.tar.xz.asc darktable-4.2.0.tar.xz`
+
+# Upload this tarball into GitHub
+
+Create the release page as Draft and upload the artifacts (.tar.xz and .tar.xz.asc).
+
+The MacOS and Windows binaries will be uploaded at the same location when ready. 
+
+# Announce it to the OS maintainers
+
+A message must be sent to the **MacOS** and **Windows** maintainers in charge of creating the binary release.
+
+A message must be sent to the **GNU/Linux** maintainer of the OBS packages.
