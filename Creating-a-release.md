@@ -16,9 +16,6 @@ The new camera supported (copy/paste to end of RELEASE_NOTES.md):
 
 `$ tools/check_camera_support --compare release-4.0.1 HEAD`
 
-(Note that since the White Balance presets have been moved to a separate JSON file
-it wont be retrieved here).
-
 # Generate the AUTHORS file
 
 `$ ./tools/release/generate-authors.sh release-4.0.1 HEAD > AUTHORS`
