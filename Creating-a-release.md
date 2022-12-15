@@ -4,7 +4,7 @@ This will be the message copied/pasted into GitHub, sent to dt-dev and dt-user m
 
 ### For counting commits:
 
-`$ ./tools/release/generate-commit-counts.sh release-4.1.0`
+`$ ./tools/release/devel-stats.sh release-4.1.0`
 
 ### For counting PR:
 is:pr is:closed milestone:4.2 
