@@ -44,6 +44,10 @@ Generate again the script to get a clean list of the translation for the release
 
 `$ ./tools/release/generate-translation.sh`
 
+# Update appdata for the new release
+
+An entry into : `data/darktable.appdata.xml.in`
+
 # Create the release tarball
 
 The tag must be signed.
