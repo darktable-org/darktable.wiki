@@ -22,3 +22,8 @@ There are still things you can help with, which don't necessarily end up in the 
 
 If you think you're ready, then start [Hacking on darktable](https://github.com/darktable-org/darktable/wiki/Hacking-on-darktable)
 
+## Listing all maker & modes in WB presets
+
+`$ cat data/wb_presets.json | jq '. | .wb_presets[].maker'`
+
+`$ cat data/wb_presets.json | jq '. | .wb_presets[].models[].model'`
