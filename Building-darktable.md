@@ -276,22 +276,11 @@ There is a package in the arch user repository (AUR) called darktable-git. At th
 ## Minimal dependencies
 
 ```
-sudo pacman -S base-devel cmake intltool lensfun curl exiv2 lcms2 librsvg libxslt sqlite
-mkdir aur
-cd aur/
-git clone https://aur.archlinux.org/pugixml.git
-cd pugixml/
-makepkg -sri
-cd
+sudo pacman -S base-devel cmake intltool lensfun curl exiv2 lcms2 librsvg libxslt sqlite pugixml
 ```
 ## Optional dependencies
 ```
-sudo pacman -S openexr libwebp flickcurl graphicsmagick libcups libsoup libgphoto2 sdl mesa-libgl dbus-glib
-cd aur
-git clone https://aur.archlinux.org/osm-gps-map.git
-cd osm-gps-map
-makepkg -sri
-cd
+sudo pacman -S openexr libwebp flickcurl graphicsmagick libcups libsoup libgphoto2 sdl mesa-libgl dbus-glib osm-gps-map
 ```
 ## Usermanual
 ```
