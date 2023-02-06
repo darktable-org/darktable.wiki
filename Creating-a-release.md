@@ -12,7 +12,7 @@ is:pr is:closed milestone:4.2
 ### For counting issues:
 is:issue is:closed milestone:4.2
 
-The new camera supported (copy/paste to end of RELEASE_NOTES.md):
+### The new camera supported (copy/paste to end of RELEASE_NOTES.md):
 
 `$ tools/check_camera_support --compare release-4.0.1 HEAD`
 
