@@ -181,7 +181,7 @@ Modules are the interfaces for IOPs, i.e. image-processing filters stacked in th
 Most IOP have 3 variant of their pixel-filtering part:
 1. a pure C implementation, in `process()`
 2. a C optimized version, with SSE2 intrinsics, in `process_sse2()`
-3. an OpenCL version, offloading the computation to the GPU, in `process_opencl()`.
+3. an OpenCL version, offloading the computation to the GPU, in `process_cl()`.
 
 An example of a dummy IOP can be found in [src/iop/useless.c](https://github.com/darktable-org/darktable/blob/master/src/iop/useless.c) and used as a boilerplate.
 
