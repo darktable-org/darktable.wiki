@@ -50,7 +50,7 @@ Generate again the script to get a clean list of the translation for the release
 
 # Update appdata for the new release
 
-An entry into : `data/darktable.appdata.xml.in`
+An entry into : `data/org.darktable.darktable.appdata.xml.in`
 
 # Create the release tarball
 
