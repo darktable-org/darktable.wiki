@@ -20,15 +20,19 @@ is:issue is:closed milestone:4.2
 
 `$ ./tools/release/generate-authors.sh release-4.0.1 HEAD > AUTHORS`
 
-# Create the release branch
+# For new releases
+
+Skip this section for corrective releases.
+
+## Create the release branch
 
 `$ git branch darktable-4.2.x`
 
-# Create the tag of the base branch for darktable-4.2.x
+## Create the tag of the base branch for darktable-4.2.x
 
 `$ git tag -s -a release-4.3.0 -m "the beginning of 4.3 dev cycle"`
 
-# Move to release branch and clean-up unfinished translations
+## Move to release branch and clean-up unfinished translations
 
 `$ git checkout darktable-4.2.x`
 
