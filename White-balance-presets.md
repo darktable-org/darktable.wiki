@@ -75,4 +75,4 @@ execute
 $ /usr/share/darktable/tools/extract_wb.py *
 ```
 
-You can now create new [white balance issue](https://github.com/darktable-org/darktable/issues/new?assignees=&labels=&template=noise_profile.md&title=) including generated data or prefferably - clone darkrable repo, paste data in appropriate place (sorted alphabetically) in `src/external/wb_presets.c`, compile darktable using building instructions from [Developer's portal](https://github.com/darktable-org/darktable/wiki/Developer's-portal), check if presets work and then [create a PR](https://github.com/darktable-org/darktable/pulls) with your changes.
+You can now create new [white balance issue](https://github.com/darktable-org/darktable/issues/new?assignees=&labels=&template=noise_profile.md&title=) including generated data or prefferably - clone darkrable repo, paste data in appropriate place (sorted alphabetically) in `data/wb_presets.json`, compile darktable using building instructions from [Developer's portal](https://github.com/darktable-org/darktable/wiki/Developer's-portal), check if presets work and then [create a PR](https://github.com/darktable-org/darktable/pulls) with your changes.
