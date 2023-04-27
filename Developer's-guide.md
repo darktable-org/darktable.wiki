@@ -178,10 +178,9 @@ In newer versions of darktable, this file should already be present.
 
 Modules are the interfaces for IOPs, i.e. image-processing filters stacked in the pixelpipe. IOPs can be found in [src/iop](https://github.com/darktable-org/darktable/tree/master/src/iop) and the IOP API can be found in the header [src/iop/iop_api.h](https://github.com/darktable-org/darktable/blob/master/src/iop/iop_api.h). 
 
-Most IOP have 3 variant of their pixel-filtering part:
+Most IOPs have two variants of their pixel-filtering part:
 1. a pure C implementation, in `process()`
-2. a C optimized version, with SSE2 intrinsics, in `process_sse2()`
-3. an OpenCL version, offloading the computation to the GPU, in `process_cl()`.
+2. an OpenCL version, offloading the computation to the GPU, in `process_cl()`.
 
 An example of a dummy IOP can be found in [src/iop/useless.c](https://github.com/darktable-org/darktable/blob/master/src/iop/useless.c) and used as a boilerplate.
 
