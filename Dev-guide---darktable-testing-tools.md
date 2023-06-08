@@ -48,6 +48,7 @@ The `--core` flag will pass the remainder of the command line through to darktab
 
 Debug options useful for testing include:
 * `-d perf` - adds profiling (timing) output to the console as darktable runs through the steps in a pipeline.
+* `--bench-module <modname>[,<modname2>...]` - runs the named module(s) 50 times before continuing with pipeline processing and reports the overall time for each.  `<modname>` is the basename of the shared library for the iop, which is the same as the base of its source file's name in src/iop (e.g. White Balance is 'temperature').
 * `-t <threads>` sets the maximum number of threads used by OpenMP. This is useful for reducing to single-threaded if you suspect multithreading is causing problems, and also useful for determining whether more threads is actually helping with performance.
 
 ## Notes on performance testing
