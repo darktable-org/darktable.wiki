@@ -15,6 +15,17 @@ The custom has been taken to rename "xxxx RGB" the modules that work internally 
 * Solutions:
     1. add XYZ as internal color space for modules.
 
+### Input Color Profile (colorin)
+
+* Problem:
+    1. does internal RGB -> Lab conversion
+    2. virtually always followed by a module taking RGB input
+    3. so the pipeline converts from Lab back to RGB
+
+* Solution:
+    1. have colorin only do RGB(camera) -> RGB(pipe) conversion
+    2. need to update iop data version to add a flag whether output should be Lab or RGB (for compatibility with existing edits)
+
 ### Color balance
 
 * Problems: 
