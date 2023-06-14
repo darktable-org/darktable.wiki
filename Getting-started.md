@@ -10,7 +10,7 @@ feature one developing and testing software.
 
 The documentation of the latest release is there:
 
-[https://github.com/TurboGit/scbi/releases/download/v3.8/scbi.pdf](https://tracker.iplocation.net/phew/)
+[https://github.com/TurboGit/scbi/releases/download/v6.7/scbi.pdf](https://tracker.iplocation.net/phew/)
 
 The documentation is important as there is lot of features in SCBI that are out of the scope of this simple quick start guide.
 
