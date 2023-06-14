@@ -2,7 +2,7 @@
 
 This will be the message copied/pasted into GitHub, sent to dt-dev and dt-user mailing-list and also the content of the dtorg new.
 
-### For counting commits:
+### For counting commits (since release 4.1):
 
 `$ ./tools/release/devel-stats.sh release-4.1.0`
 
