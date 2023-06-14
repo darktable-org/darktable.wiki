@@ -66,6 +66,10 @@ The tag must be signed.
 
 There is instructions on how to install & run the release. Make sure you install and start it. Ensure that you can load an image and that the release number (top-left) is properly displayed.
 
+To start it into a sandbox without touching your current installation the best is to use a memory db and send cache directory to /tmp:
+
+`$ /tmp/darktable-XXXXXX/darktable/bin/darktable --cachedir /tmp --configdir /tmp --library :memory:`
+
 # Sign the release tarball
 
 `$ gpg -ab --sign-with <YOUR-KEYID> darktable-4.2.0.tar.xz`
