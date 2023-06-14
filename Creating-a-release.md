@@ -54,6 +54,8 @@ Generate again the script to get a clean list of the translation for the release
 
 An entry into : `data/org.darktable.darktable.appdata.xml.in`
 
+`$ git commit -a -m "Add entry for 4.2 release."`
+
 # Create the release tarball
 
 The tag must be signed.
