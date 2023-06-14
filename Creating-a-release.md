@@ -2,9 +2,9 @@
 
 This will be the message copied/pasted into GitHub, sent to dt-dev and dt-user mailing-list and also the content of the dtorg new.
 
-### For counting commits (since release 4.1):
+### For counting commits (since release 4.0):
 
-`$ ./tools/release/devel-stats.sh release-4.1.0`
+`$ ./tools/release/devel-stats.sh release-4.0.0`
 
 ### For counting PR:
 is:pr is:closed milestone:4.2 
