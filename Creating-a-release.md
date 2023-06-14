@@ -48,6 +48,8 @@ Generate again the script to get a clean list of the translation for the release
 
 `$ ./tools/release/generate-translation.sh`
 
+`$ git commit -a -m "update translation section for 4.4 release."`
+
 # Update appdata for the new release
 
 An entry into : `data/org.darktable.darktable.appdata.xml.in`
