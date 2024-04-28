@@ -18,9 +18,9 @@ sudo apt install cmake llvm clang clang-tools intltool xsltproc libsaxon-java li
 ```
 And some useful optional packages with:
 ```
-sudo apt install libgphoto2-dev liblensfun-dev libgmic-dev libcolord-dev libcolord-gtk-dev libgraphicsmagick1-dev liblua5.3-dev
+sudo apt install libgphoto2-dev liblensfun-dev libgmic-dev libcolord-dev libcolord-gtk-dev libgraphicsmagick1-dev liblua5.4-dev libedit-dev libimath-dev libavif-dev libportmidi-dev libopenjp2-7-dev libsecret-1-dev libsdl2-dev openexr-dev libosmgpsmap-1.0-dev libcups2-dev
 ```
-(This has been tested with Ubuntu 20.04 and Darktable 3.2.1.)
+(This has been tested with Ubuntu 24.04 and Darktable 4.7.)
 
 ### Download and extract the latest release
 
