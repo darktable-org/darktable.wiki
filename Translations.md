@@ -14,8 +14,8 @@ Put both files on the same directory and open the po fifle:
 
 `$ poedit <lang>.po`
 
-And update it using the POT file, go to menu `[Catalog]` ->
-`[Update from POT file...]` and select `darktable.pot` file.
+And update it using the POT file, go to menu `Translation` ->
+`Update from POT File...` and select `darktable.pot` file.
 
 And start translating. Saving will update `lang.po`.
 
