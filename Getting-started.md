@@ -82,7 +82,7 @@ Or you can change the installation directory with `--prefix`:
 
 To run darktable from the sandbox with all dependencies:
 
-`$ scbi --run:"darktable" c-darktable`
+`$ scbi shell --run:"darktable" c-darktable`
 
 ## Working on darktable releases
 
@@ -98,7 +98,7 @@ the sandbox letting untouched the master build done just above.
 
 Then to run darktable 3.6.1 directly from the sandbox for testing:
 
-`$ scbi --deps --run:"darktable" c-darktable/v36`
+`$ scbi shell --run:"darktable" c-darktable/v36`
 
 ## Working on darktable with user's checkout
 
@@ -120,6 +120,6 @@ Note the `:dev` here which is a special version for user's checkout.
 
 And you can run this version using as before:
 
-`$ scbi --run:"darktable" c-darktable`
+`$ scbi shell --run:"darktable" c-darktable`
 
 That's all for this quick start guide. More information into the User's Manual.
