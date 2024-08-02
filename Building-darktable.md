@@ -3,10 +3,6 @@ It contains a lot of outdated information and needs to be updated.
 
 # Table of contents
 * [General build instructions](#general-build-instructions)
-* [Ubuntu 15.10](#ubuntu-1510)
-* [Ubuntu 16.04](#ubuntu-1604)
-* [Ubuntu 16.10](#ubuntu-1610)
-* [Ubuntu 17.04 and 17.10](#ubuntu-1704-and-1710)
 * [Ubuntu 20.04.1 and 20.10](#ubuntu-20041-and-2010)
 * [Ubuntu 22.04](#ubuntu-2204)
 * [Fedora](#fedora)
@@ -42,103 +38,6 @@ To build all the docs (must be run after `./build.sh` script):
 ```
 ./build-doc.sh
 ``` 
-
-# Ubuntu 15.10
-Note: including this in order to support those with AMD graphics cards that require the fglrx driver - no longer supported on Ubuntu 16.04 or above.
-
-Note: There is no llvm-3.9/clang-3.9 in Ubuntu 16.04, so test-compilation of OpenCL programs can not be done.
-
-* Build status: PASS
-
-Perform the instructions for Ubuntu 16.04, plus:
-
-Create CLI script for jsonschema:
-```
-echo "#! /usr/bin/python3
-# EASY-INSTALL-ENTRY-SCRIPT: 'jsonschema==2.4.0','console_scripts','jsonschema'
-__requires__ = 'jsonschema==2.4.0'
-import sys
-from pkg_resources import load_entry_point
-
-if __name__ == '__main__':
-    sys.exit(
-        load_entry_point('jsonschema==2.4.0', 'console_scripts', 'jsonschema')()
-    )" | sudo tee /usr/local/bin/jsonschema
-sudo chmod +x /usr/local/bin/jsonschema
-```
-
-# Ubuntu 16.04
-Note: binary packages are available from pmjdebruijn's release ppa.
-
-* Build status: PASS
-Note: There is no llvm-3.9/clang-3.9 in Ubuntu 16.04, so test-compilation of OpenCL programs can not be done.
-
-## Minimal dependencies:
-```
-sudo apt-get install gcc g++ cmake intltool xsltproc libgtk-3-dev libxml2-utils libxml2-dev liblensfun-dev librsvg2-dev libsqlite3-dev libcurl4-gnutls-dev libjpeg-dev libtiff5-dev liblcms2-dev libjson-glib-dev libexiv2-dev libpugixml-dev python3-pkg-resources
-```
-## Optional dependencies:
-```
-sudo apt-get install libgphoto2-dev libsoup2.4-dev libopenexr-dev libwebp-dev libflickcurl-dev libopenjpeg-dev libsecret-1-dev libgraphicsmagick1-dev libcolord-dev libcolord-gtk-dev libcups2-dev libsdl1.2-dev libsdl-image1.2-dev libgl1-mesa-dev libosmgpsmap-1.0-dev libopenjp2-7-dev python3-jsonschema libopenjp2-7-dev
-```
-## Usermanual:
-```
-sudo apt-get install default-jdk gnome-doc-utils libsaxon-java fop imagemagick docbook-xml docbook-xsl
-```
-
-## Translated man pages:
-
-`sudo apt-get install po4a`
-
-# Ubuntu 16.10
-Note: binary packages are available from pmjdebruijn's release ppa.
-
-* Build status: PASS
-
-## Minimal dependencies:
-
-```
-sudo apt-get install gcc g++ cmake intltool xsltproc libgtk-3-dev libxml2-utils libxml2-dev liblensfun-dev librsvg2-dev libsqlite3-dev libcurl4-gnutls-dev libjpeg-dev libtiff5-dev liblcms2-dev libjson-glib-dev libexiv2-dev libpugixml-dev libpod-parser-perl
-```
-## Optional dependencies:
-```
-sudo apt-get install libgphoto2-dev libsoup2.4-dev libopenexr-dev libwebp-dev libopenjpeg-dev libsecret-1-dev libgraphicsmagick1-dev libcolord-dev libcolord-gtk-dev libcups2-dev libsdl1.2-dev libsdl-image1.2-dev libgl1-mesa-dev libosmgpsmap-1.0-dev libopenjp2-7-dev llvm-3.9 clang-3.9 python3-jsonschema
-```
-Also, in order for llvm to be found, you need to do:
-
-`export LLVM_DIR=/usr/lib/llvm-3.9/lib/cmake/llvm`
-
-## Usermanual:
-
-`sudo apt-get install default-jdk gnome-doc-utils libsaxon-java fop imagemagick docbook-xml docbook-xsl`
-
-## Translated man pages:
-
-`sudo apt-get install po4a`
-
-# Ubuntu 17.04 and 17.10
-
-Note: binary packages are available from pmjdebruijn's release ppa.
-
-* Build status: PASS
-
-## Minimal dependencies:
-
-```
-sudo apt-get install gcc g++ cmake intltool xsltproc libgtk-3-dev libxml2-utils libxml2-dev liblensfun-dev librsvg2-dev libsqlite3-dev libcurl4-gnutls-dev libjpeg-dev libtiff5-dev liblcms2-dev libjson-glib-dev libexiv2-dev libpugixml-dev
-```
-## Optional dependencies:
-```
-sudo apt-get install libgphoto2-dev libsoup2.4-dev libopenexr-dev libwebp-dev libflickcurl-dev libopenjp2-7-dev libsecret-1-dev libgraphicsmagick1-dev libcolord-dev libcolord-gtk-dev libcups2-dev libsdl1.2-dev libsdl-image1.2-dev libgl1-mesa-dev libosmgpsmap-1.0-dev libopenjp2-7-dev llvm-3.9 clang-3.9 python3-jsonschema
-```
-
-## Usermanual:
-
-`sudo apt-get install default-jdk gnome-doc-utils libsaxon-java fop imagemagick docbook-xml docbook-xsl`
-
-## Translated man pages:
-
-`sudo apt-get install po4a`
 
 # Ubuntu 20.04.1 and 20.10
 
