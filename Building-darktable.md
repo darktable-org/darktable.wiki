@@ -8,6 +8,7 @@ It contains a lot of outdated information and needs to be updated.
 * [Ubuntu 16.10](#ubuntu-1610)
 * [Ubuntu 17.04 and 17.10](#ubuntu-1704-and-1710)
 * [Ubuntu 20.04.1 and 20.10](#ubuntu-20041-and-2010)
+* [Ubuntu 22.04](#ubuntu-2204)
 * [Fedora](#fedora)
 * [openSUSE](#opensuse)
 * [Debian 8 Jessie](#debian-8-jessie)
@@ -158,6 +159,22 @@ sudo apt-get install libgphoto2-dev libsoup2.4-dev libopenexr-dev libwebp-dev li
 The following two optional dependencies can't be installed using official repository (but can be done manually or using other repositories):
 * Ubuntu 20.04 and 20.10 ship with libgmic-dev 2.4.5 and darktable requires >= 2.7, so it can't be installed using official's repository.
 * libavif is available with the package libavif-dev, but only available on Ubuntu hirsute (future version of Ubuntu)
+
+# Ubuntu 22.04
+
+* Build status: PASS
+* Tested with darktable 4.4.0, 4.4.2, 4.6, 4.8
+
+## Minimal dependencies:
+
+```
+sudo apt-get -y install build-essential appstream-util desktop-file-utils gettext git intltool libatk1.0-dev libcairo2-dev libcolord-dev libcolord-gtk-dev libcups2-dev libcurl4-gnutls-dev libimage-exiftool-perl libfuse2 libgdk-pixbuf2.0-dev libglib2.0-dev libgraphicsmagick1-dev libgtk-3-dev libinih-dev libjpeg-dev libjson-glib-dev liblcms2-dev liblensfun-dev liblensfun-bin liblensfun-data-v1 liblensfun1 libopenjp2-7-dev libosmgpsmap-1.0-dev libpango1.0-dev libpng-dev libportmidi-dev libpugixml-dev librsvg2-dev libsaxon-java libsdl2-dev libsecret-1-dev libsqlite3-dev libtiff5-dev libwebp-dev libx11-dev libxml2-dev libxml2-utils ninja-build perl po4a python3-jsonschema xsltproc zlib1g-dev appstream
+```
+
+## Optional dependencies:
+```
+sudo apt-get install libavif-dev libgmic-dev libgphoto2-dev libheif-dev libimath-dev libopenexr-dev libjxl-dev x11proto-dev libxfixes-dev
+```
 
 # Fedora
 
