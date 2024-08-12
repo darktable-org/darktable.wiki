@@ -31,7 +31,7 @@ Best practices for auto-vectorization:
 
 * avoid branches in loops that change the control flow. Use inline statements like `absolute = (x > 0) ? x : -x;` so they can be converted to bytes masks in SIMD,
 * pixels should only be referenced from the base pointer of their array and the indices of the loops, not from implicit pointer increments, for example:
-```lang-C
+```c
 float *image = (float *)in; 
 for(size_t i= 0; i < height; ++i)
 {
@@ -44,7 +44,7 @@ for(size_t i= 0; i < height; ++i)
 }
 ```
 should be written :
-```lang-C
+```c
 float *const restrict image = (float *)in; 
 for(size_t i = 0; i < height; ++i)
 {
@@ -56,7 +56,7 @@ for(size_t i = 0; i < height; ++i)
 ```
 In the former, the address pointed by `pixel` depends on the previous loop iteration, which prevents parallelization and vectorization, and also makes the code more difficult to read. The latter uses an indexing that only depends on `i` and `j` loop increments, avoids false aliasing, and is easier to read (we immediately spot the array indexing).
 * avoid carrying `struct` arguments in functions called in loops, and unpack the `struct` members before the loop. Vectorization can't be performed on structures, but only on `float` and `int` scalars and arrays. For example:
-```lang-C
+```c
 typedef struct iop_data_t
 {
   float[4] pixel;
@@ -77,7 +77,7 @@ void loop(const float *in, float *out, const size_t width, const size_t height, 
 } 
 ```
 should be written:
-```lang-C
+```c
 typedef struct iop_data_t
 {
   float[4] pixel DT_ALIGNED_PIXEL; // align on 16-bits addresses
@@ -144,25 +144,46 @@ To facilitate collaboration, a coding style guide is in order.
 
 Defined by use so far:
 
-* use american-english spelling, especially for user-visible strings
-* spaces instead of tabs
-* shiftwidth=2
-* remove trailing white space
-* { and } in their own lines
-
+* Use American English spelling, especially for user-visible strings
+* Spaces instead of tabs
+* `shiftwidth=2`
+* Remove trailing white space
+* `{` and `}` in their own lines
+* Keep the formatting for SQL code as you see it, there was a lot of manual effort to keep it readable
+```c
+    DT_DEBUG_SQLITE3_PREPARE_V2(dt_database_get(darktable.db),
+                                "INSERT INTO main.color_labels (imgid, color)"
+                                "  SELECT ?1, color"
+                                "  FROM main.color_labels"
+                                "  WHERE imgid = ?2",
+                                -1, &stmt, NULL);
+```
+* Keep parameters in function definitions in their own lines
+```c
+void commit_params(struct dt_iop_module_t *self,
+                   dt_iop_params_t *p1,
+                   dt_dev_pixelpipe_t *pipe,
+                   dt_dev_pixelpipe_iop_t *piece);
+```
+* Keep line length below 90 characters
+* On complex boolean operations, keep the logical operator (`||` or `&&`) at the beginning of the line and only one per line
+```c
+  if(!strcasecmp(cc, ".dt")
+     || !strcasecmp(cc, ".dttags")
+     || !strcasecmp(cc, ".xmp"))
+```
 Here are two modelines that you can add to your source files that will help with sticking to these defaults:
 
-```
+```c
 // vim: shiftwidth=2:expandtab:tabstop=2:cindent
 // kate: tab-indents: off; indent-width 2; replace-tabs on; indent-mode cstyle; remove-trailing-space on;
 ```
-There is a tool in the repository that will beautify any code in the tree. It is here:
 
-`tools/beautify_style.sh`
+There is a tool in the repository that uses `clang-format` to beautify any code in the tree: `tools/beautify_style.sh`. Keep in mind that the rules for `clang-format` may be out-dated and not necessarily reflect all of the rules above.
 
-For emacs, all that's needed is the following content in the file $TOP/.dir-locals.el:
+For Emacs, all that's needed is the following content in the file `$TOP/.dir-locals.el`:
 
-```
+```lisp
 ((c-mode . ((c-file-style . "bsd")
         (c-basic-offset . 2)
         (indent-tabs-mode . nil))))
