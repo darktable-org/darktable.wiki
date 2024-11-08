@@ -2,15 +2,13 @@ If you are here, the first step you'll need is to be able to build and test dark
 
 # Building & testing using SCBI
 
-The SCBI tool (Setup Config Build Install) is a tool that can managed
-softwares from sources. It can configure, build and install it. The
+The SCBI tool (Setup Config Build Install) is a tool that can manage and build
+software from source. It can configure, build and install it. The
 nice feature is that this tool is **hybrid** (can handle fully automated build and at the same time fully configurable from the
 command line). It handles user's checkout which one very important
 feature one developing and testing software.
 
-The documentation of the latest release is there:
-
-[https://github.com/TurboGit/scbi/releases/download/v6.7/scbi.pdf](https://tracker.iplocation.net/phew/)
+The documentation of the latest release is [here](https://github.com/TurboGit/scbi/releases/download/v6.7/scbi.pdf).
 
 The documentation is important as there is lot of features in SCBI that are out of the scope of this simple quick start guide.
 
