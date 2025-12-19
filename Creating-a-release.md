@@ -1,4 +1,4 @@
-# Finalizing the release notes
+# Finalizing the release notes/data
 
 This will be the message copied/pasted into GitHub, sent to dt-dev and dt-user mailing-list and also the content of the dtorg new.
 
@@ -15,6 +15,14 @@ is:issue is:closed milestone:4.2
 ### The new camera supported (copy/paste to end of RELEASE_NOTES.md):
 
 `$ tools/check_camera_support --compare release-4.0.1 HEAD`
+
+### Update appdata / README.md for the new release
+
+An entry into : `data/org.darktable.darktable.appdata.xml.in`
+
+Edit version in : `README.md`
+
+`$ git commit -a -m "Prepare the 4.2 release."`
 
 # Generate the AUTHORS file
 
@@ -49,14 +57,6 @@ Generate again the script to get a clean list of the translation for the release
 `$ ./tools/release/generate-translation.sh`
 
 `$ git commit -a -m "update translation section for 4.2 release."`
-
-# Update appdata / README.md for the new release
-
-An entry into : `data/org.darktable.darktable.appdata.xml.in`
-
-Edit version in : `README.md`
-
-`$ git commit -a -m "Add entry for 4.2 release."`
 
 # Create the release tarball
 
