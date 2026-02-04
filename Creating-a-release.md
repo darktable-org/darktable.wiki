@@ -92,4 +92,4 @@ The MacOS and Windows binaries will be uploaded at the same location when ready.
 - Select `Nightly PKG`
 - Click on `[Run workflow]` button, select the release tag and `[Run workflow]`.
 
-When the action ends, downloads the artifacts for Windows and macOS.
+When the action ends, downloads the artifacts from the Releases page (look for the date of the build) for Windows and macOS and the GNU/Linux AppImage and uploaded them.
