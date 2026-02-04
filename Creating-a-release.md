@@ -89,7 +89,7 @@ The MacOS and Windows binaries will be uploaded at the same location when ready.
 # Create the binaries using GitHub
 
 - Go to GitHub Actions
-- Select CI
+- Select `Nightly PKG`
 - Click on `[Run workflow]` button, select the release tag and `[Run workflow]`.
 
 When the action ends, downloads the artifacts for Windows and macOS.
