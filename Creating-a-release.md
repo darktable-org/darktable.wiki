@@ -86,8 +86,10 @@ Create the release page as Draft and upload the artifacts (.tar.xz and .tar.xz.a
 
 The MacOS and Windows binaries will be uploaded at the same location when ready. 
 
-# Announce it to the OS maintainers
+# Create the binaries using GitHub
 
-A message must be sent to the **MacOS** and **Windows** maintainers in charge of creating the binary release.
+- Go to GitHub Actions
+- Select CI
+- Click on `[Run workflow]` button, select the release tag and `[Run workflow]`.
 
-A message must be sent to the **GNU/Linux** maintainer of the OBS packages.
+When the action ends, downloads the artifacts for Windows and macOS.
