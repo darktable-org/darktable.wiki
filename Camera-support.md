@@ -2,7 +2,7 @@
 
 Every new camera means new things to explore for both camera manufacturers and software developers.
 
-Open source software like darktable doesn't have direct connections with manufacturers to get raw format specs and SDK before camera releases (nor is that feasible w/o and NDA), so we have to depend on samples and data provided by users, and reverse engineering by developers.
+Open source software like darktable doesn't have direct connections with manufacturers to get raw format specs and SDK before camera releases (nor is that feasible w/o an NDA), so we have to depend on samples and data provided by users, and reverse engineering by developers.
 
 Here's all the steps involved in getting new cameras to work with darktable (and for older cameras to get better).
 
