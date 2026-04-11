@@ -27,7 +27,7 @@ Examples include:
 - **Artifact removal**: reducing compression artifacts (e.g., JPEG blocking).
 - **Dust and scratch removal**: cleaning scanned film or prints.
 - **Color restoration**: correcting fading in digitized old photographs.
-- **Structure-based inpainting**: analyzing surrounding texture and structure to fill the removed region. Practically, this means removing power lines, a trash bin, or even a passerby from a street shot. The result is determined by the existing image content; no new scene elements are invented. Retouch can already do this kind of work, but not always quickly or easily.
+- **Structure-based inpainting**: analyzing surrounding texture and structure to fill the removed region. Practically, this means removing power lines, a trash bin. The result is determined by the existing image content; no new scene elements are invented. Retouch can already do this kind of work, but not always quickly or easily.
 
 ## Unsupported Use Cases
 
