@@ -27,20 +27,23 @@ Examples include:
 - **Artifact removal**: reducing compression artifacts (e.g., JPEG blocking).
 - **Dust and scratch removal**: cleaning scanned film or prints.
 - **Color restoration**: correcting fading in digitized old photographs.
-- **Structure-based inpainting**: analyzing surrounding texture and structure to fill the removed region. Practically, this means removing power lines, a trash bin. The result is determined by the existing image content; no new scene elements are invented. Retouch can already do this kind of work, but not always quickly or easily.
+- **Content-aware object removal (restricted)**: removing objects may be acceptable when the resulting area is reconstructed exclusively from existing image data.
+  - Example: removing a sensor dust spot or a small distracting element using surrounding pixels (inpainting based only on local context).
+  - Constraint: the reconstruction must not introduce new semantic elements or structures that were not already present elsewhere in the image.
 
 ## Unsupported Use Cases
 
 The following types of AI models are explicitly out of scope:
 
-- **Object removal**: deleting people, objects, or scene elements.  
-  - Example: removing a passerby from a street photo.
+- **Generative object replacement (not allowed)**: filling removed areas with newly generated content that is not derived from existing image regions is not permitted.
+  - Example: removing a person and synthesizing a plausible background (e.g., generating new buildings, textures, or scenery not visible in the original frame).
 - **Object insertion**: adding new elements not present at capture time.  
   - Example: adding animals, people, or artificial objects.
 - **Scene modification**: replacing or significantly altering parts of the image.  
   - Example: changing the sky, altering backgrounds, or modifying landscapes.
 - **Generative transformations**: stylistic or structural changes that reinterpret the image.  
   - Example: converting a photograph into a painting-like result or changing seasons.
+
 
 ## Guiding Principle
 
