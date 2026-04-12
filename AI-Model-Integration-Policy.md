@@ -4,6 +4,12 @@ This page defines the scope and principles for integrating AI models into Darkta
 
 Darktable is intended to remain a tool for photographic development and enhancement. AI integration must support the improvement of captured images without altering their semantic content or introducing elements that were not present in the original scene.
 
+## Execution and Privacy Requirements
+
+All AI models must run entirely locally on the user’s machine. Integration of models that require access to external network services (e.g., cloud-based inference, remote APIs, or online dependencies) is not permitted.
+
+This ensures that image data remains private and under the user’s control at all times, and guarantees that all processing is reproducible, deterministic, and independent of third-party services or connectivity.
+
 ## Supported Use Cases
 
 The following categories of AI-assisted tools are considered appropriate:
