@@ -66,7 +66,7 @@ The tag must be signed.
 
 `$ ./tools/release/create_release.sh`
 
-There is instructions on how to install & run the release. Make sure you install and start it. Ensure that you can load an image and that the release number (top-left) is properly displayed.
+There is instructions on how to install & run the release displayed at the end of the build. Make sure you install and start it. Ensure that you can load an image and that the release number (top-left) is properly displayed.
 
 To start it into a sandbox without touching your current installation the best is to use a memory db and send cache directory to /tmp:
 
