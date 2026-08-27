@@ -93,3 +93,7 @@ The MacOS and Windows binaries will be uploaded at the same location when ready.
 - Click on `[Run workflow]` button, select the release tag and `[Run workflow]`.
 
 When the action ends, downloads the artifacts from the Releases page (look for the date of the build) for Windows and macOS and the GNU/Linux AppImage and uploaded them.
+
+# Synchronization with other projects
+
+- darktable-ai : it is needed to create a new entry for the release version.
