@@ -10,7 +10,7 @@ Get the po file for your language from the repository:
 Get the latest generic PO template file:
 [POT](https://github.com/darktable-org/darktable/tree/master/po/darktable.pot)
 
-Put both files on the same directory and open the po fifle:
+Put both files on the same directory and open the .po file:
 
 `$ poedit <lang>.po`
 
