@@ -80,19 +80,19 @@ You can verify the signature with:
 
 `$ gpg --verify darktable-4.2.0.tar.xz.asc darktable-4.2.0.tar.xz`
 
-# Upload this tarball into GitHub
-
-Create the release page as Draft and upload the artifacts (.tar.xz and .tar.xz.asc).
-
-The MacOS and Windows binaries will be uploaded at the same location when ready. 
-
 # Create the binaries using GitHub
 
 - Go to GitHub Actions
 - Select `Nightly PKG`
 - Click on `[Run workflow]` button, select the release tag and `[Run workflow]`.
 
-When the action ends, downloads the artifacts from the Releases page (look for the date of the build) for Windows and macOS and the GNU/Linux AppImage and uploaded them.
+When the action ends, get the sha256sum from each artifacts and report them into the release notes. 
+
+# Upload this tarball into GitHub (deprecated)
+
+Create the release page as Draft and upload the artifacts (.tar.xz and .tar.xz.asc).
+
+The MacOS and Windows binaries will be uploaded at the same location when ready. 
 
 # Synchronization with other projects
 
